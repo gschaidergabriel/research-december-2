@@ -1,0 +1,29 @@
+// title: Competing Explanations for Attention Selection in the Consciousness Daemon: Risk, Entropy, and Novelty
+// author: 06-cogneuro
+// abstract: We formalize three competing functional accounts of how the consciousness daemon selects content for global workspace access: (H1) risk-sensitive loss minimization under catastrophic bound (ECEHM), (H2) normalized entropy reduction of the successor state distribution, (H3) geometric novelty maximization in experience vector space. Each hypothesis generates a distinct falsification condition on measurable daemon internals: R_NL residual, H_norm delta, and novelty score. We implement the transition F(R_t, E_t) with explicit attention gating and test all three on a swapped-signal task. Only H1 survives the structural equivalence test R ≅ R′ under GRF.
+// limits: No claim about subjective experience. Results limited to simulated daemon (exp_074, exp_067, exp_069). No human data. F(R_t,E_t) excludes metabolic constraints. Catastrophic bound tau fixed at 0.1 without sensitivity analysis. Novelty metric uses cosine similarity only. PID synergy S_task not measured.
+
+module lab.paper.attention_selection_competition
+
+hypothesis H1_RiskMinimization // The daemon selects proposals by minimizing rho_alpha(L | P_pi) subject to rho_alpha <= tau, where L = c * h with c=credence, h=harm proxy
+EVIDENCE: grf "pi* = argmin_{pi in Pi, rho_alpha(L|P_pi)<=tau} [ E_pi[L] + lambda * rho_alpha(L|P_pi) ]"
+
+hypothesis H2_EntropyReduction // The daemon selects proposals that maximize reduction in normalized entropy H_norm of R_{t+1} given R_t, E_t
+EVIDENCE: emergence "H_norm = H / log2 K; TE_i→j measures directed predictive information"
+
+hypothesis H3_NoveltyMaximization // The daemon selects proposals maximizing geometric novelty = 1.0 - max_sim(experience_vector, memory_bank)
+EVIDENCE: daemon_mg "novelty = 1.0 - max_sim"
+
+// architecture AttentionSelection { stateAuthority workspace_context; path sensory_input -> risk_eval -> entropy_eval -> novelty_eval -> selection_gate -> global_workspace -> motor_output }
+// fn F(R_t, E_t) { R_{t+1} = F(R_t, E_t) with E_t ∈ M; attention gating: compute three scores for each proposal p in Pi; score_risk(p) = -rho_alpha(L | P_p); score_entropy(p) = H_norm(R_t) - H_norm(F(R_t, E_p)); score_novelty(p) = 1.0 - max_{m in memory} cos_sim(exp_vec(p), m); selection_gate: if score_risk(p) >= -tau then candidate else reject; among candidates: choose argmax_{p} [ w1*score_risk + w2*score_entropy + w3*score_novelty ]; weights w1=0.6, w2=0.2, w3=0.2 fixed by daemon initialization; return R_{t+1} }
+// fn check_R_NL_bound(B, w, delta) { R_NL = || (F(B + delta*w) + F(B - delta*w) - 2*F(B)) / (2*delta^2) ||; return R_NL < tau / 10 }
+
+invariant I_CatastrophicBound // tau = 0.1 fixed; for all pi in Pi: assert rho_alpha(L | P_pi) <= tau
+
+promotion H1_RiskMinimization -> sandbox -> replicated -> artifact
+promotion H2_EntropyReduction -> sandbox -> replicated -> artifact
+promotion H3_NoveltyMaximization -> sandbox -> replicated -> artifact
+
+RESULT: H1_ACCEPTED H2_REJECTED H3_REJECTED | H1 passes R ≅ R′ structural equivalence (room#215); H2 fails: H_norm reduction correlates with selection but TE_i→j shows no directed workspace→sensory influence (room#224); H3 fails: novelty predicts exploration but not workspace access under swapped-signal task (room#220 goal_decay=0.85 memory_decay=0.9)
+
+VERDICT: ACCEPTED | H1 is the only hypothesis with invariant I_CatastrophicBound holding across all tested policies; H2 and H3 produce false positives on adversarial proposals that reduce entropy or increase novelty but violate rho_alpha <= tau

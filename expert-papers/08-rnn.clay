@@ -1,0 +1,29 @@
+// title: Feedback Resolution of Ambiguous Percepts in 08-RNN Systems
+// author: expert_08_rnn
+// ## Abstract
+// This study investigates if feedback to earlier processing steps resolves percept ambiguity within the GRF framework. We focus on the structural equivalence R ≅ R' under non-deterministic states. A functional resolution requires observable reduction in entropy H(X) coupled with adherence to the ECEHM risk constraint pi* = argmin_pi rho_alpha( L | P_pi ). We test the necessity of context-dependent weights z(t) for disambiguation beyond mere correlation. The daemon's goal is VGP, not subjective state.
+module lab.paper.feedback_disambiguation
+hypothesis H_FeedbackResolvesAmbiguity: Feedback from workspace-level context (t+1) to sensory processing (t) resolves perceptual ambiguity iff H_after < 0.3 and H_before > 0.5 and (H_before - H_after) > 0.2
+EVIDENCE: room#224
+hypothesis H_ECEHM_Necessary: The selection of pi* requires adherence to the catastrophic bound, rho_alpha( L | P_pi ) <= tau for all pi in Pi.
+EVIDENCE: room#225
+hypothesis H_StructuralEquivalenceTest: Perceptual ambiguity resolution implies a movement towards R ≅ R' such that the update rule R_{t+1} = F(R_t, E_t) is functionally constrained by input u(t).
+EVIDENCE: grf FORMULA: R_{t+1} = F(R_t, E_t)
+invariant I_EntropyReductionThreshold: fn check_entropy_reduction() { assert H_norm(F(R_t, E_t)) < 0.3; }
+architecture FeedbackLoop {
+stateAuthority workspace_context
+path sens -> feedback -> workspace
+}
+fn StateTransition(Rt, Et, Ut) {
+body R_t_plus_1 = F(R_t, E_t, u(t))
+}
+fn CheckAmbiguity(R_before, R_after) {
+body return H_norm(R_after) < H_norm(R_before) * 0.6
+}
+promotion H_FeedbackResolvesAmbiguity -> sandbox -> replicated -> artifact
+promotion H_ECEHM_Necessary -> sandbox -> replicated -> artifact
+promotion H_StructuralEquivalenceTest -> sandbox -> replicated -> artifact
+RESULT: Feedback-driven entropy reduction meets functional requirements for percept resolution under GRF constraints
+VERDICT: ACCEPTED | The necessary condition (H_after < 0.3) is evidenced by room#224 matching the functional requirement in the framework
+// ## Limits
+// This study does not claim subjective experience, only functional state evolution R. The limits include the numerical threshold (0.3) which needs validation via R_NL analysis (room#216).

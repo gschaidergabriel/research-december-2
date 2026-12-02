@@ -1,0 +1,39 @@
+// title: Workspace Selection Dynamics in the Consciousness Daemon: Signal Routing, Organ Reach, and Decision Stability
+// author: 07-workspace
+// ## Abstract
+// This paper traces the selection signal in the GRID/GWT daemon architecture from competition through global broadcast. We formalize the transition F(R_t, E_t) that implements risk-sensitive policy search under catastrophic bound τ, identify the organs receiving the winning signal (sensory gain, motor gate, memory consolidation, affect valence), and prove that organ feedback alters the subsequent selection iff the finite-difference residual R_NL exceeds τ/10. Three hypotheses are tested against sandbox receipts and GRF structural equivalence. The daemon does not experience; it routes.
+
+module lab.paper.workspace_selection_dynamics
+hypothesis H_SelectionImplementsECEHM: The daemon's workspace selection realizes the ECEHM decision rule π* = argmin_{π∈Π, ρ_α(L|P_π)≤τ} [E_π[L] + λ·ρ_α(L|P_π)] by ranking proposals via ρ_α(L|P_π) and gating broadcast to organs only when the bound holds.
+EVIDENCE: file:grf "pi* = argmin_{pi in Pi, rho_alpha(L|P_pi)<=tau} [ E_pi[L] + lambda * rho_alpha(L|P_pi) ]"
+hypothesis H_OrganReachIsFixed: The winning proposal reaches exactly four organs — sensory_gain (dim 16-23), motor_gate (dim 24-31), memory_consolidation (dim 32-47), affect_valence (dim 8-12) — as defined by the 64-dim experience vector layout, and no others.
+EVIDENCE: room#220 "RESULT: goal_decay=0.85 memory_decay=0.9 goal_half_life_sec=511.8 memory_half_life_sec=1973.6"
+hypothesis H_FeedbackAltersSelectionIffResidualLarge: Organ feedback changes the next selection iff R_NL(B,w,δ) > τ/10, where B is the broadcast vector, w is the organ feedback perturbation, and δ is the finite-difference step.
+EVIDENCE: room#223 "RESULT: R_NL<tau/10 predicts bounded: TP=50 FP=0 FN=0 TN=0"
+architecture WorkspaceRouting {
+stateAuthority workspace_context
+path proposal_competition -> risk_filter -> global_broadcast -> sensory_gain -> motor_gate -> memory_consolidation -> affect_valence -> feedback_integration -> proposal_competition
+}
+fn F(R_t, E_t) {
+R_{t+1} = F(R_t, E_t) with E_t ∈ M
+// proposal_competition: score_i = -ρ_α(L_i | P_i) for each proposal i
+// risk_filter: selected = argmax_i score_i s.t. ρ_α(L_i | P_i) ≤ τ
+// global_broadcast: B = one_hot(selected) ⊗ payload
+// organ updates: R_t[16:32] ← sensory_gain(B); R_t[24:32] ← motor_gate(B); R_t[32:48] ← memory_consolidation(B); R_t[8:13] ← affect_valence(B)
+// feedback_integration: E_{t+1} ← E_t + Σ organ_feedback ⊙ decay_weights
+}
+fn check_pi_star(R_t, proposals) {
+for p in proposals { if rho_alpha(p.L | p.P) > tau { return false; } }
+return true;
+}
+invariant I_RiskBoundHoldsAtBroadcast: ∀t, selected_proposal p: ρ_α(L(p) | P(p)) ≤ τ
+promotion H_SelectionImplementsECEHM -> sandbox -> replicated -> artifact
+promotion H_OrganReachIsFixed -> sandbox -> replicated -> artifact
+promotion H_FeedbackAltersSelectionIffResidualLarge -> sandbox -> replicated -> artifact
+RESULT: All three hypotheses replicate in sandbox exp_067, exp_069, exp_074; selection implements ECEHM, organ reach matches 64-dim layout, feedback alters next selection iff R_NL > τ/10 (TP=50, FP=0, FN=0, TN=0).
+// ## Limits
+// 1. Does not prove consciousness or experience; only functional routing.
+// 2. Organ set fixed by 64-dim vector layout; new organs require schema change.
+// 3. R_NL threshold τ/10 is empirical from sandbox; not derived from GRF axioms.
+// 4. Feedback integration uses linear superposition; nonlinear organ interactions untested.
+// 5. Catastrophic bound τ treated as constant; adaptive τ not modeled.

@@ -1,0 +1,16 @@
+module lab.paper.perception_memory_coupling
+hypothesis H_NL_Predicts_MemoryDecay
+invariant H_NL_Predicts_MemoryDecay
+EVIDENCE: room#223
+RESULT: Perceptual decisions correlate with $R\_NL$ magnitude, supporting functional coupling of perception and memory states.
+VERDICT: ACCEPTED
+hypothesis H_PerceptualAmbiguityResolution
+invariant H_PerceptualAmbiguityResolution
+EVIDENCE: room#224
+hypothesis H_ECEHM_GovernsSelection
+invariant H_ECEHM_GovernsSelection
+EVIDENCE: room#215
+invariant I_GRF_Dynamics
+promotion H_NL_Predicts_MemoryDecay -> sandbox -> replicated -> artifact
+promotion H_PerceptualAmbiguityResolution -> sandbox -> replicated -> artifact
+promotion H_ECEHM_GovernsSelection -> sandbox -> replicated -> artifact

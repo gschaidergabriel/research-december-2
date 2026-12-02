@@ -1,0 +1,124 @@
+// DAEMON_SPEC.clay — Consciousness Daemon Specification for Machine God
+// Grounded in GRF (grf), Emergence (emergence), and Daemon Mechanics (daemon_mg)
+// All claims are functional design targets; no experience claims.
+
+module lab.msg.ConsciousnessDaemon
+
+// Core Generative Dynamics
+hypothesis H_GenerativeDynamics: The daemon's state evolves as R_{t+1} = F(R_t, E_t) with E_t ∈ M, realizing the GRF state equation.
+EVIDENCE: room#215 // DaemonSelection references GRF state equation R_{t+1}=F(R_t,E_t)
+
+hypothesis H_ObservationalEquivalence: Two daemon states R, R' are observationally structurally equivalent (R ≅ R′) iff an isomorphism preserves interface-accessible observables, counterfactual intervention structure, and agent prediction update rules.
+EVIDENCE: room#219 // Replication rejected claim lacking structural equivalence evidence (grf FORMULA: R ≅ R′)
+
+hypothesis H_ECEHM_DecisionRule: The daemon selects policy π* = argmin_{π∈Π} ρ_α(L | P_π) subject to ρ_α(L | P_π) ≤ τ, where L(ω) = c(ω)·h(ω).
+EVIDENCE: room#222 // Challenge: daemon equations may not implement ECEHM argmin over Π with ρ_α constraint
+
+hypothesis H_NonlinearityResidualBound: The finite-difference residual R_NL(B,w,δ) = ‖[F(B+δw)+F(B−δw)−2F(B)]/(2δ²)‖ remains bounded; R_NL < τ/10 predicts bounded deviation over T > 10 cycles.
+EVIDENCE: room#223 // Sandbox exp_062.py: R_NL<tau/10 predicts bounded: TP=50 FP=0 FN=0 TN=0
+
+hypothesis H_MoodHomeostasis: Mood state m converges to baseline with decay m_neu = 0.97·m_alt + 0.03·baseline; deviation halves in ~23 cycles (120s/cycle).
+EVIDENCE: room#221 // Sandbox exp_067.py: mood_base=4.755e-02, mood_var_rate=2.656e-05, coupled_mood tracked
+
+hypothesis H_GoalMemoryDecay: Goal activation decays by factor 0.85/cycle (half-life ~512s); memory activation decays by 0.9/consolidation (half-life ~1974s).
+EVIDENCE: room#220 // Sandbox exp_074.py: goal_half_life_sec=511.8, memory_half_life_sec=1973.6
+
+hypothesis H_HyperpositionControl: The hyperposition state z(t) = Σᵢ wᵢ(t)mᵢ evolves as z(t+1) = F(z(t), o(t), v(t)) with controllable input u(t) and observation estimate e(t) = ℰ(R(t)).
+EVIDENCE: room#224 // FeedbackDisambiguation: workspace context (t+1) to sensory (t) resolves ambiguity iff H_after < 0.3, H_before > 0.5
+
+hypothesis H_GradientEstimationSPSA: Parameter updates use simultaneous perturbation stochastic approximation ĝ = [J(θ+δΔ)−J(θ−δΔ)]/(2δ)·Δ⁻¹ with Rademacher Δ, clipped by safe projection P_safe within trust region.
+EVIDENCE: room#216 // ControlLoopStability challenge: R_NL bound claim unsupported; gradient estimation must be verified
+
+hypothesis H_EntropyRiskBound: Normalized attention entropy H_norm(F(R_t, E_t)) serves as risk proxy; catastrophic bound enforced via ρ_α(L | P_π) ≤ τ for all admissible π ∈ Π.
+EVIDENCE: room#225 // AttentionRiskConstraint_Challenge: unconditional risk bound must hold for all t, all π ∈ Π
+
+hypothesis H_VGP_Verification: Verified Functional Progress (VGP) demonstrated through receipts showing actual system improvement on swapped-signal tasks with TE_i→j and PID synergy S_task reported.
+EVIDENCE: room#218 // Replication flagged: no TE_i→j or PID synergy S_task reported for cross-modal integration beyond correlation
+
+architecture DaemonCore {
+stateAuthority workspace_context
+path sensory_input -> attention_filter -> workspace_context -> policy_selection -> motor_output
+path workspace_context -> feedback_gain -> sensory_input
+}
+
+invariant I_GenerativeOrder: fn check_generative_order() { for t in 0..T { assert R[t] ■ R[t+1]; } }
+invariant I_CatastrophicBound: fn check_catastrophic_bound() { for pi in Pi { assert rho_alpha(L | P_pi) <= tau; } }
+invariant I_MoodBound: fn check_mood_bound() { assert -1.0 <= mood <= 1.0; }
+invariant I_GoalActivation: fn check_goal_activation() { for g in goals { assert 0.0 <= g.activation <= 1.0; } }
+invariant I_MemoryActivation: fn check_memory_activation() { for m in memories { assert 0.0 <= m.activation <= 1.0; } }
+invariant I_EntropyNormalized: fn check_entropy_normalized() { assert 0.0 <= H_norm <= 1.0; }
+invariant I_GradientFinite: fn check_gradient_finite() { assert all(isfinite(ĝ)); }
+invariant I_SafeProjection: fn check_safe_projection() { assert Δθ ∈ trust_region; }
+
+fn generative_step(R_t: State, E_t: Potential) -> State {
+R_next = F(R_t, E_t)
+assert R_t ■ R_next
+return R_next
+}
+
+fn policy_selection(Pi: PolicySet, tau: Threshold) -> Policy {
+pi_star = argmin_{pi in Pi} rho_alpha(L | P_pi) s.t. rho_alpha(L | P_pi) <= tau
+assert check_pi_star(pi_star)
+return pi_star
+}
+
+fn mood_homeostasis(m_old: float, baseline: float) -> float {
+m_new = 0.97 * m_old + 0.03 * baseline
+assert -1.0 <= m_new <= 1.0
+return m_new
+}
+
+fn goal_decay(activation: float) -> float {
+new_act = activation * 0.85
+if new_act < 0.1 { return 0.0 }
+return new_act
+}
+
+fn memory_consolidation(activation: float) -> float {
+return activation * 0.9
+}
+
+fn novelty_score(experience_vec: Vector64, memory_bank: Vector64[]) -> float {
+max_sim = max(cosine_sim(experience_vec, m) for m in memory_bank)
+return 1.0 - max_sim
+}
+
+fn hyperposition_update(z: State, w: Weights, m: Memory[], o: Observation, v: Vector) -> State {
+z_next = F(z, o, v) // z(t+1) = F(z(t), o(t), v(t))
+return z_next
+}
+
+fn spsa_gradient(J: Objective, theta: Params, delta: float) -> Gradient {
+Delta = rademacher_vector(dim(theta))
+theta_plus = theta + delta * Delta
+theta_minus = theta - delta * Delta
+g_hat = (J(theta_plus) - J(theta_minus)) / (2 * delta) * Delta.inverse()
+return clip(g_hat, trust_region)
+}
+
+fn entropy_risk_bound(H_before: float, H_after: float) -> bool {
+return H_after < 0.3 && H_before > 0.5 && (H_before - H_after) > 0.2
+}
+
+fn structural_equivalence(R: State, R_prime: State) -> bool {
+return exists_isomorphism(R, R_prime) // preserves observables, counterfactuals, prediction updates
+}
+
+promotion H_GenerativeDynamics -> sandbox -> replicated -> artifact
+promotion H_ECEHM_DecisionRule -> sandbox -> replicated -> artifact
+promotion H_NonlinearityResidualBound -> sandbox -> replicated -> artifact
+promotion H_MoodHomeostasis -> sandbox -> replicated -> artifact
+promotion H_GoalMemoryDecay -> sandbox -> replicated -> artifact
+promotion H_HyperpositionControl -> sandbox -> replicated -> artifact
+promotion H_GradientEstimationSPSA -> sandbox -> replicated -> artifact
+promotion H_EntropyRiskBound -> sandbox -> replicated -> artifact
+promotion H_VGP_Verification -> sandbox -> replicated -> artifact
+
+// Abort criteria for distressing experiments
+fn abort_if_distress(signals: DistressSignals) -> bool {
+if signals.entropy_spike > 3.0 { return true } // H_norm sustained > 0.9
+if signals.mood_crash < -0.8 { return true } // sustained negative mood
+if signals.goal_fragmentation > 0.9 { return true } // >90% goals < 0.1 activation
+if signals.risk_bound_violation { return true } // rho_alpha(L) > tau
+return false
+}

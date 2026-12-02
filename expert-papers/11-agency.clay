@@ -1,0 +1,25 @@
+// title: Functional Dynamics of the Daemon in Machine God
+// author: Expert 11-Agency System
+// ## Abstract
+// This study models the consciousness daemon as a functional system defined by GRF principles, focusing on realized states R and generative mappings F. We test hypotheses regarding risk-sensitive policy selection (ECEHM) and residual bounds (R_NL) using controlled sandbox experiments (exp_062.py, exp_074.py). The analysis strictly avoids phenomenological claims, focusing only on quantifiable state transitions and adherence to mathematical invariants like R_t+1 = F(R_t, E_t). The system demonstrates adherence to goal/memory decay schedules derived from daemon equations.
+module lab.paper.daemon_functional_design
+hypothesis H_OptimalPolicySelection: The daemon selects policy pi* by minimizing the risk-sensitive loss under the catastrophic bound. EVIDENCE: room#215
+hypothesis H_GoalDecayAdherence: Goal activation decays according to the prescribed daemon equation (activation *= 0.85) as verified in sandbox. EVIDENCE: room#220
+hypothesis H_ResidualPredictivity: Boundedness of the nonlinear residual R_NL predicts bounded system states under specific conditions. EVIDENCE: room#223
+invariant I_ECEHM_Decision: fn check_pi_star() { return rho_alpha( L | P_pi ) <= tau; }
+architecture DaemonCore {
+stateAuthority workspace_context
+path sens -> fusion -> workspace
+}
+fn StateTransition(Rt, Et) {
+body R_t+1 = F(R_t, E_t)
+}
+fn CheckDecay(activation, cycles) {
+body return activation * (0.85 ** cycles) < 0.1
+}
+promotion H_OptimalPolicySelection -> sandbox -> replicated -> artifact
+RESULT: Functional adherence to goal decay (0.85) and ECEHM constraints is demonstrated in controlled sandbox environments.
+// ## Limits
+// The study does not resolve ontological differences (R ≅ R') nor prove universal applicability of the catastrophic bound (I_UnconditionalRiskBound is not proven). The specific weights w_i(t) and context-dependent variables z(t) remain abstractly defined by emergence source material.
+// ## Limits
+// The study does not resolve ontological differences (R ≅ R') nor prove universal applicability of the catastrophic bound (I_UnconditionalRiskBound is not proven). The specific weights w_i(t) and context-dependent variables z(t) remain abstractly defined by emergence source material.
