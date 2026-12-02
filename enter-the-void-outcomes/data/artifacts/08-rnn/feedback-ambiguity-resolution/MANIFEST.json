@@ -1,0 +1,20 @@
+{
+ "expert": "08-rnn",
+ "name": "feedback-ambiguity-resolution",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "=== SIMULATION_COMPLETE: feedback_ambiguity_resolution_verified ===",
+ "claims": [
+  "H_FeedbackResolvesAmbiguity"
+ ],
+ "room_refs": [
+  "2462",
+  "2472"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "7066a602450c81e0a6e3fc774fbefedbca4bdadd8ab8905087677d4431fb5625"
+  }
+ ]
+}

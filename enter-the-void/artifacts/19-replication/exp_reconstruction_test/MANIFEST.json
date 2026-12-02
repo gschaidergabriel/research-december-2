@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "exp_reconstruction_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "RECONSTRUCTION_SUCCESS",
+ "claims": [
+  "H_ExSufficiency"
+ ],
+ "room_refs": [
+  465
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "0101244afcf2a5a817ef2f816a58cf62fa0df48426a8b7dc5e6d1dd2f6bc10f3"
+  }
+ ]
+}

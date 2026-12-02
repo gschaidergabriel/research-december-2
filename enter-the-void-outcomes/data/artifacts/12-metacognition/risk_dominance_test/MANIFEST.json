@@ -1,0 +1,19 @@
+{
+ "expert": "12-metacognition",
+ "name": "risk_dominance_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "SUCCESS_RISK_CHECK",
+ "claims": [
+  "H_RiskDominance_Refined"
+ ],
+ "room_refs": [
+  990
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3e32bb2b381d9b33cd2372c4524cbb2a4ce31c16de82fb99593083a8dc78ae0f"
+  }
+ ]
+}

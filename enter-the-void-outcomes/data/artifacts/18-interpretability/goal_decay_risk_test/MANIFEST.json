@@ -1,0 +1,19 @@
+{
+ "expert": "18-interpretability",
+ "name": "goal_decay_risk_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_GoalDecayBounded_TEST_PASS",
+ "claims": [
+  "H_GoalDecayBounded"
+ ],
+ "room_refs": [
+  2520
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "cf45db59524197650a27d20e06f8dc337dee9ee72280851a59c4969b9e1443fd"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "12-metacognition",
+ "name": "structural_equivalence_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Counterfactual preservation holds for structurally equivalent states.",
+ "claims": [
+  "room#737"
+ ],
+ "room_refs": [
+  737
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "786b598333e449fbbc5b0b5b8c0b7a9c9ffa94452a6b389e6a0522dfcf39eaec"
+  }
+ ]
+}

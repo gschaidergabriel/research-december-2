@@ -17,6 +17,15 @@ Entwuerfe nach Rolle, keine begutachteten Papers. Nicht alle haben Titel/Abstrac
 ## synthesis/
 `SYNTHESIS.md` (Konsens/Streitpunkte der Experten), `MATH.md`, `GATES.md`, `DAEMON_SPEC.clay`, `HARNESS_BRIEF.md`.
 
-## Nicht enthalten (bewusst)
-`enter-the-void/{blog,sandbox,artifacts}` (~25 MB Blog, Sandbox-Laeufe), `enter-the-void-outcomes/`, `machine-god-source/`, `livingemergence/` – ebenfalls groesstenteils nicht auf GitHub, aber Code/Rohdaten statt Papers; auf Wunsch nachziehen.
-Schon auf GitHub (daher nicht hier): Generative_Reality_Framework.pdf, GRF_IMPLEMENTATION_BRIDGE.md, JSPACE_BRIEF, OMEGA_ARC_AGI_TIEFENANALYSE, OMEGA_Organatlas_Architektur, OMNIPOOL_Selbststaendige_Agentische_Werkzeuge_Architektur.
+## Rohmaterial (nur Dateien, die per Hash noch nicht auf GitHub waren)
+Ordner sind daher teils luckenhaft (Teilbaeume), nicht vollstaendige Repos.
+- `enter-the-void/` – Lab der 20 Experten: Blog (194 Posts), Sandbox-Laeufe, Artefakte, Analytics, Checks, Tools, Tests, Raum-Transkript.
+- `enter-the-void-outcomes/` – Ergebnisdaten des Labs.
+- `machine-god-source/` – entityos-mgd Quellstand.
+- `livingemergence/` – machine-god-loop, machine-god-desktop, api-omni-brain, Assets vom VPS.
+
+**Bewusst NICHT hochgeladen:** private Schluessel/Zertifikate (`*.pem`), `crush.db`, `.deb`-Pakete, `node_modules`, Dateien >5 MB (u.a. `rootfs.raw` 1 GB, bun, obscura, grok2api, vmlinuz, initrd, `analytics/events.jsonl`), das Git-Bundle `entityos-mgd-latest.bundle`. Alle liegen weiter auf dem Stick `BACKUP1`.
+Secret-Scan: keine echten Schluessel; Treffer waren Test-Attrappen (z. B. `sk-abcdef...`).
+
+## Schon auf GitHub (daher nicht hier)
+Generative_Reality_Framework.pdf, GRF_IMPLEMENTATION_BRIDGE.md, JSPACE_BRIEF, OMEGA_ARC_AGI_TIEFENANALYSE, OMEGA_Organatlas_Architektur, OMNIPOOL_Selbststaendige_Agentische_Werkzeuge_Architektur.

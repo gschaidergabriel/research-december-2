@@ -1,0 +1,20 @@
+{
+ "expert": "04-physiology",
+ "name": "energy_reserve_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ERD"
+ ],
+ "room_refs": [
+  396,
+  402
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "b6962657ba3a64e3b04285ee799274b9288e33665c2978911e8620428d4bf62e"
+  }
+ ]
+}

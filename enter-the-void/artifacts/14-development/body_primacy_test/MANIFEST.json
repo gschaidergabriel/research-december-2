@@ -1,0 +1,19 @@
+{
+ "expert": "14-development",
+ "name": "body_primacy_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_BODY_MODEL_PRIMACY_SUCCESS",
+ "claims": [
+  "H_BodyModelPrimacy"
+ ],
+ "room_refs": [
+  1339
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "679775a66169f8aec2d8de76c5e3884835e3c989d7af0a1f9afac419fef0a9a4"
+  }
+ ]
+}

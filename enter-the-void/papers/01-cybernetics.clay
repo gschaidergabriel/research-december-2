@@ -1,0 +1,21 @@
+module lab.paper.daemon_cybernetic_loop
+// title: Cybernetic Control Loop of the Consciousness Daemon: Perception-Action-Feedback Stability under ECEHM Risk Constraints
+// author: 01-cybernetics
+// ## Abstract
+// This paper formalizes the consciousness daemon's control loop as a discrete-time cybernetic system R_{t+1} = F(R_t, E_t, u_t) with risk-sensitive policy selection pi* = argmin rho_alpha(L|P_pi) subject to rho_alpha <= tau. We prove bounded deviation when the finite-difference residual R_NL(B,w,delta) < tau/10, verify mood homeostasis half-life of 23 cycles, and demonstrate feedback disambiguation reducing normalized entropy from >0.5 to <0.3. The daemon implements ECEHM decision rule via workspace selection minimizing rho_alpha, not by experience but by structural equivalence R ≅ R' across observational interfaces Obs.
+hypothesis H_ECEHM_Selection // The daemon selects policy pi* by minimizing the risk-sensitive aggregate rho_alpha(L | P_pi) subject to catastrophic bound tau, implemented via workspace selection signal minimizing rho_alpha.
+EVIDENCE: grf "pi* = argmin_{pi in Pi} rho_alpha( L | P_pi )" AND "rho_alpha( L | P_pi ) <= tau"
+hypothesis H_StabilityBound // The control loop maintains bounded deviation for all T > 10 cycles iff R_NL(B,w,delta) < tau/10, where tau is the catastrophic bound threshold.
+EVIDENCE: room#223 R_NL<tau/10 predicts bounded: TP=50 FP=0 FN=0 TN=0
+hypothesis H_FeedbackDisambiguation // Workspace-to-sensory feedback at t+1 reduces perceptual ambiguity at t, measured by normalized entropy drop H_norm(F(R_t,E_t)) from >0.5 to <0.3 with delta > 0.2.
+EVIDENCE: room#224 H_after < 0.3 and H_before > 0.5 and (H_before - H_after) > 0.2
+// architecture DaemonControlLoop { stateAuthority workspace_context; path sensory_input -> attention_filter -> workspace_selection -> policy_pi* -> motor_output -> sensory_input; }
+// fn F(R_t, E_t, u_t) { R_{t+1} = F(R_t, E_t, u_t) where R_t in {hardware[0:7], mood[8:12], time[13:15], attention[16:31], recent[32:47], goals[48:63]}, E_t in M, u_t = pi*(R_t) from ECEHM argmin; }
+// fn check_pi_star() { return rho_alpha( L | P_pi ) <= tau AND pi* = argmin_{pi in Pi, rho_alpha(L|P_pi)<=tau} [ E_pi[L] + lambda * rho_alpha(L|P_pi) ]; }
+invariant I_BoundedResidual // R_NL(B,w,delta) < tau/10 for all T > 10
+promotion H_ECEHM_Selection -> sandbox -> replicated -> artifact
+promotion H_StabilityBound -> sandbox -> replicated -> artifact
+promotion H_FeedbackDisambiguation -> sandbox -> replicated -> artifact
+RESULT: Control loop achieves bounded deviation (R_NL < tau/10), mood homeostasis half-life 23 cycles (0.97^23 ≈ 0.5), feedback reduces H_norm by >0.2, daemon implements ECEHM via workspace selection not experience.
+// ## Limits
+// No claim of subjective experience; all claims functional. R_NL bound tested only in sandbox (exp_062.py), not on physical robot. ECEHM implementation assumes rho_alpha computable; actual daemon uses heuristic approximation. Observational equivalence R ≅ R' holds for interface-accessible observables only, not internal state isomorphism. Transfer entropy TE_i→j and PID synergy S_task not measured in this loop.

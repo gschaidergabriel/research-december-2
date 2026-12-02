@@ -1,0 +1,24 @@
+{
+ "expert": "05-realtime",
+ "name": "mood-arousal-coupling-sim",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "SIMULATION_PASSED: Mood-arousal coupling validated; invariant holds; structural equivalence preserved",
+ "claims": [
+  "H_MoodDecayCoupledToArousal",
+  "H_AdaptiveDecayCalibration",
+  "I_CouplingBound"
+ ],
+ "room_refs": [
+  "92",
+  "117",
+  "125",
+  "129"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "7051469e31fc5bc8cb32327a5513c541f7cc12ce1a1ffb1120ad5a00ebfd0e3e"
+  }
+ ]
+}

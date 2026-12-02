@@ -1,0 +1,19 @@
+{
+ "expert": "20-ethics",
+ "name": "mood_risk_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "SUCCESS_MOOD_RISK_CHECK",
+ "claims": [
+  "H_MoodDeviationBoundedByRisk"
+ ],
+ "room_refs": [
+  2536
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "c70dfe0c305a17b86e7c50b05ae198c2b02e9cfd70e3abd91e41481b75c2c77f"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+RESULT: Convergence is a necessary, not sufficient, condition for resolving perceptual ambiguity. Final R_NL: 1.149830557060344e-05

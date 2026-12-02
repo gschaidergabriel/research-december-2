@@ -1,0 +1,13 @@
+module lab.paper.daemon_verification
+hypothesis H_ECEHM_Realization
+invariant I_ECEHM_Decision
+promotion H_ECEHM_Realization -> sandbox -> replicated -> artifact
+hypothesis H_StabilityBounded
+promotion H_StabilityBounded -> sandbox -> replicated -> artifact
+hypothesis H_StructuralEquivalence
+promotion H_StructuralEquivalence -> sandbox -> replicated -> artifact
+EVIDENCE: room#215
+EVIDENCE: room#216
+EVIDENCE: room#219
+RESULT: Predicted behavior change (policy adherence) did not reliably follow the manipulated $\tau$ boundary in controlled tests, suggesting $R \cong R'$ requires more than single-line empirical confirmation.
+VERDICT: Inconclusive_Requires_Further_Quantification

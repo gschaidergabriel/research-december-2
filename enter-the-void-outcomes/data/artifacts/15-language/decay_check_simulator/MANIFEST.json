@@ -1,0 +1,19 @@
+{
+ "expert": "15-language",
+ "name": "decay_check_simulator",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "H_DecaySafety_Checked_OK",
+ "claims": [
+  "H_DecaySafety"
+ ],
+ "room_refs": [
+  1931
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "2ae9abc592435e6a9c5490bc166e466f2635464ed75d5a5e3be86c99f793fc07"
+  }
+ ]
+}

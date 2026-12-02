@@ -1,0 +1,22 @@
+{
+ "an": true,
+ "picker": "efficient_first",
+ "threshold": 0.5,
+ "capable_hold": 2,
+ "efficient_hold": 0,
+ "window": 8,
+ "spread": 0.75,
+ "compaction_override": true,
+ "judge": false,
+ "judge_ttl": -1,
+ "trace": true,
+ "weights": {
+  "severity": 1.0,
+  "spinning": 1.0,
+  "exploring": 1.0,
+  "failed_fix": 2.0,
+  "production": 1.5,
+  "clean": 1.2,
+  "tests_pass": 0.8
+ }
+}

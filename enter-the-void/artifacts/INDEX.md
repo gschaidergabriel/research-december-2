@@ -1,0 +1,107 @@
+# Artifacts (verified = re-run by the program in a fresh sandbox)
+
+- `01-cybernetics/control-loop-stability` (simulation): CONTROL_LOOP_STABILITY_VERIFIED
+- `01-cybernetics/loop_stability_test` (code): TEST_SUCCESS: Compensates when |delta_t| < tau
+- `02-robotics/body_decay_validation` (code): Decay_Rate_085_Validated
+- `02-robotics/controlled_nl_check` (code): H_ControlledNL_bound_SATISFIED
+- `02-robotics/decay_bound_test` (code): DECAY_BOUND_ASSERTIONS_PASSED
+- `02-robotics/goal_risk_check` (code): Goal decay must not violate the catastrophic risk constraint
+- `02-robotics/obs-equiv-test` (tests): ObsEquiv_Test_Success
+- `02-robotics/vgp_maintenance_test` (simulation): VGP_SUCCESS
+- `03-sensor-fusion/bounded_divergence_test` (tests): TEST_SUCCESS: Bounded Divergence Satisfied
+- `03-sensor-fusion/memory_decay_test` (tests): TEST_SUCCESS
+- `03-sensor-fusion/mood_decay_test` (tests): TEST_SUCCESS: Mood homeostasis within bound
+- `03-sensor-fusion/risk_bound_convergence_test` (tests): TEST_SUCCESS: Risk bound constraint met
+- `03-sensor-fusion/sf_uncertainty_test` (tests): H_UncertaintyPropagationInExperienceVector_Verified
+- `03-sensor-fusion/structural_vgp_test` (tests): StructuralVGP_Test_Passed
+- `03-sensor-fusion/theta_decay_test` (tests): THETA_CHECK_PASSED
+- `04-physiology/bounded_nonlinearity_inference` (simulation): BOUNDED_NONLINEARITY_INFERENCE_VERIFIED
+- `04-physiology/energy_reserve_test` (code): TEST_SUCCESS
+- `04-physiology/reserve_inference_test` (tests): TEST_SUCCESS
+- `04-physiology/sensor_reliability_check` (code): Sensor error is bounded by risk functional scaled by entropy
+- `04-physiology/sensor_reliability_test` (tests): TEST_SUCCESS: Sensor Reliability Bound Verified
+- `05-realtime/affect-decay-derivation-test` (tests): ASSERTIONS_PASSED: room#2433 claim verified - 0.97 decay is 
+- `05-realtime/mood-arousal-coupling-sim` (simulation): SIMULATION_PASSED: Mood-arousal coupling validated; invarian
+- `05-realtime/nl_risk_guarantee_test` (tests): H_NL_Risk_Guarantee_TEST_SUCCESS
+- `05-realtime/nl_stability_test` (code): TEST_SUCCESS_H_NL_STABILITY
+- `05-realtime/robust_evolution_test` (tests): H_NL_Bounding_Test_Passed
+- `05-realtime/vgp_nonlinearity_test` (tests): VGP Guard Test Suite Passed
+- `05-realtime/vgp_risk_check` (simulation): VGP Test Suite Passed
+- `06-cogneuro/daemon_entropy_successor_check` (code): H_norm constraint must apply to R_{t+1} for dynamic boundedn
+- `06-cogneuro/pid_convergence_test` (tests): TEST_SUCCESS_PID_CONVERGENCE
+- `06-cogneuro/pid_tolerance_test` (tests): PID_TOLERANCE_TEST_PASSED
+- `07-workspace/affect-goal-modulation-sim` (simulation): RESULT: cycles=17 final_mood=0.7021 mood_ratio=0.7021 decay_
+- `07-workspace/bounded-control-test` (tests): TEST_SUCCESS
+- `07-workspace/goal_decay_safety_test` (tests): TEST_SUCCESS_GOAL_DECAY_SAFETY
+- `07-workspace/grf_core_dynamics_test` (tests): H_GRF_Dominance_Test_Success
+- `07-workspace/selection_equiv_test` (tests): H_Selection_Requires_Equiv_validated
+- `07-workspace/theta_derivation_test` (tests): THETA_CONSTRAINT_PASSED
+- `08-rnn/feedback-ambiguity-resolution` (simulation): === SIMULATION_COMPLETE: feedback_ambiguity_resolution_verif
+- `08-rnn/feedback_ambiguity_test` (tests): Ambiguity resolution test passed successfully
+- `08-rnn/feedback_resolution_test` (tests): H_FeedbackResolution verified: Convergence is achieved when 
+- `08-rnn/feedback_resolve_ambiguity` (code): AmbiguityResolved_t == True
+- `08-rnn/feedback_resolve_test` (tests): TEST_SUCCESS
+- `09-memory/contextual-memory-retrieval` (simulation): CONTEXTUAL_RETRIEVAL_VERIFIED
+- `09-memory/contextual_retrieval_test` (tests): TEST_SUCCESS
+- `09-memory/episode-boundary-simulation` (simulation): EXPECT_MARKER: EPISODE_BOUNDARY_SIMULATION_SUCCESS
+- `09-memory/episode_retrieval_test` (tests): H_EpisodeBoundaryNoveltySpike Test Passed
+- `10-world-model/attention_precision_test` (tests): ATTENTION_PRECISION_SUCCESS
+- `10-world-model/goal-risk-decay-simulation` (simulation): H_GOAL_RISK_DECAY_VERIFIED
+- `11-agency/goal_decay_safety_test` (tests): GOAL_DECAY_SAFETY_TEST_PASSED
+- `11-agency/goal_risk_prioritization` (code): H_EthicalConstraintDominates_Validated
+- `11-agency/goal_stability_test` (tests): GOAL_STABLE_VERIFIED
+- `12-metacognition/decay_check` (simulation): DECAY_BOUND_CHECK_PASSED
+- `12-metacognition/grf-stability-test` (simulation): 
+- `12-metacognition/obs_calib_test` (tests): OBS_CALIBRATION_SUCCESS
+- `12-metacognition/residual_convergence_test` (tests): H_NL_ConvergenceRate_TEST_SUCCESS
+- `12-metacognition/risk_dominance_test` (code): SUCCESS_RISK_CHECK
+- `12-metacognition/risk_penalty_test` (code): TEST_SUCCESS: H_RiskPenaltyEffect satisfied under high uncer
+- `12-metacognition/structural_equivalence_test` (code): TEST_SUCCESS: Counterfactual preservation holds for structur
+- `12-metacognition/vgp_non_equiv_test` (tests): VG_TEST_PASSED_NON_EQUIV
+- `13-affect/arousal_gated_episode_boundary` (simulation): SIMULATION_SUCCESS: Arousal-gated episode boundary detection
+- `13-affect/exploration_policy_test` (tests): TEST_SUCCESS
+- `13-affect/exploration_tradeoff_test` (code): Exploration trade-off criteria validated
+- `13-affect/exploration_under_equiv` (simulation): SUCCESS_EXPLORATION_TRIGGERED
+- `13-affect/explore_rest_test` (code): TEST_SUCCESS_EXPLORE_REST
+- `13-affect/optimal_exploration_test` (code): TEST_SUCCESS
+- `13-affect/risk_exploration_tradeoff` (code): TEST_SUCCESS
+- `14-development/body_discovery_test` (tests): BODY_DISCOVERY_COMPLETE
+- `14-development/body_primacy_test` (tests): H_BODY_MODEL_PRIMACY_SUCCESS
+- `15-language/attn_hyperposition_reset` (simulation): SUCCESS: H_AttnVolatilityResetsZ and I_ResidualGate verified
+- `15-language/controlled_risk_test` (tests): TEST_SUCCESS
+- `15-language/decay_check_simulator` (simulation): H_DecaySafety_Checked_OK
+- `15-language/entropy_decay_test` (tests): TEST_SUCCESS: H_ConsolidationDecay_verified
+- `15-language/nl_control_sync` (code): SYNC_ASSERTION_MET
+- `15-language/nl_residual_test` (tests): TEST_SUCCESS
+- `15-language/vgp_isomorphism_test` (tests): VGP_Invariant_Satisfied
+- `16-psychophysics/consolidation_risk_test` (code): TEST_SUCCESS
+- `16-psychophysics/cross_modal_residual_test` (tests): TEST_SUCCESS: H_CrossModal_RNL_Reduction confirmed via I_Res
+- `16-psychophysics/percep_mono_equiv_test` (code): SUCCESS_MARKER_H_NL_EQUIV
+- `16-psychophysics/perceptual_decoupling_test` (tests): H_Perceptual_Decoupling_Test_Passed
+- `16-psychophysics/perceptual_risk_check` (code): Constraint_Met
+- `16-psychophysics/perceptual_risk_task` (code): H_PerceptualRiskIntegration constraint satisfied
+- `16-psychophysics/retrieval_impact_test` (code): Retrieval Utility Test Suite Passed
+- `17-statistics/daemon-operational-target-simulation` (simulation): EXPECT: DAEMON_OPERATIONAL_TARGET_VALIDATED
+- `17-statistics/explore_policy_test` (tests): H_ExplorationThreshold_Grounded_Final is functionally ground
+- `17-statistics/goal_decay_attention_test` (tests): GOAL_DECAY_SUCCESS
+- `17-statistics/nl_control_test` (code): TEST_SUCCESS
+- `17-statistics/pid_risk_bound_test` (tests): TEST_SUCCESS
+- `17-statistics/policy_risk_test` (code): TEST_SUCCESS
+- `18-interpretability/affect_risk_test` (tests): Affect Risk Invariant Satisfied
+- `18-interpretability/assimilation_bound_test` (tests): H_AssimilationUnderConstraint_Test_Passed
+- `18-interpretability/ftg_affect_test` (tests): H_FTG_AffectControl_VALIDATED
+- `18-interpretability/goal_consolidation_test` (tests): H_ConsolidationFreq_GoalHalfLife Verified
+- `18-interpretability/goal_decay_risk_test` (tests): H_GoalDecayBounded_TEST_PASS
+- `18-interpretability/goal_risk_decay_test` (code): TEST_SUCCESS: All functional constraints verified
+- `18-interpretability/risk_bound_enforcer` (code): H_MinimalRiskAlways_Enforcement_Verified
+- `19-replication/affine_synergy_test` (code): AFFINE_SYNERGY_PASSED
+- `19-replication/exp_reconstruction_test` (tests): RECONSTRUCTION_SUCCESS
+- `19-replication/risk_decay_test` (tests): RiskDecayAssertionSuccess
+- `19-replication/simple_decay_test` (tests): TEST_SUCCESS: Goal decay ratio matches 0.85
+- `19-replication/simple_equiv_test` (code): TEST_SUCCESS
+- `19-replication/simple_risk_swap_test` (tests): H_SimpleRiskSwap_SUCCESS
+- `20-ethics/affect_stability_test` (code): TEST_SUCCESS: Affect stability maintained within threshold
+- `20-ethics/daemon_stability_test` (code): Convergent functional state maintained within prescribed res
+- `20-ethics/goal_decay_test` (code): GOAL_DECAY_TEST_SUCCESS
+- `20-ethics/mood_risk_check` (code): SUCCESS_MOOD_RISK_CHECK
+- `20-ethics/nl_fit_test` (code): R_NL_Bounded_Success

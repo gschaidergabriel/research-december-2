@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "memory_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_Consolidation_Threshold"
+ ],
+ "room_refs": [
+  962
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "0202f9b7b888a155365adc7724941a5ea1413485b0e1257f7cfd594bfe1ec545"
+  }
+ ]
+}

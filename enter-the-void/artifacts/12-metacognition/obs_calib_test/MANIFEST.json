@@ -1,0 +1,19 @@
+{
+ "expert": "12-metacognition",
+ "name": "obs_calib_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "OBS_CALIBRATION_SUCCESS",
+ "claims": [
+  "room#714"
+ ],
+ "room_refs": [
+  714
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "ab4970d25ea342e5a0700b4c9bb634ed5929b26b0a882fa11b9b7af509e2625b"
+  }
+ ]
+}

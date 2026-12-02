@@ -1,0 +1,27 @@
+[frank-agent fa-6ef3afc7a9 model=nemotron-3-ultra-550b-a55b rc=0 ms=156912 organs=titan:ok,kontext:ok,shadow:empty files=0 log=60 db=ok]
+This appears to be the first turn of our conversation - there's no prior conversation to summarize. I've been reading the titan_claude package files to write the architecture report you requested. Let me now write that report.
+<tool_call>
+<function=view>
+<parameter=file_path>
+/home/immortal369/.claude/star/titan_claude/events.py
+</parameter>
+<parameter=offset>
+200
+</parameter>
+</function>
+</tool_call>
+## Current State
+
+**Task**: Write a factual architecture report to `~/repos/github_all/machine-god/titan/TITAN_MX_REPORT.md` (max 120 lines) about the `titan_claude` package, covering 7 specific areas with file:line citations.
+
+**Progress**: Completed READ-ONLY exploration of all 16 source files in `/home/immortal369/.claude/star/titan_claude/`. No files modified.
+
+**Files Read & Analyzed**:
+- `hook.py` (462 lines) - Main hook entry, source execution, compile orchestration, ledger logging
+- `core.py` (261 lines) - TITAN-MX compiler port (Go → Python), ContextItem/Request/Result, selection algorithm
+- `kern.py` (151 lines) - Kernel system prompt candidate generator + CLAUDE.compact.md coverage checker
+- `organs.py` (173 lines) - 19-slot organ register (slots 0-18), all authority=NONE, 17 wired, 1 discarded
+- `organ_layer.py` (154 lines) - Activation scaling, emergent boost (f2_weg), compression, supersession, organ token caps, budget calculation
+- `native.py` (505 lines) - 11 native organ loaders (interoception, body, anomaly, engineering, planner, temporal, metacognition, normat
+full: /home/immortal369/.local/share/frank-agent/runs/fa-6ef3afc7a9.md
+rc=0

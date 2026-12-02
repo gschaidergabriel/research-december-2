@@ -1,0 +1,19 @@
+{
+ "expert": "18-interpretability",
+ "name": "assimilation_bound_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_AssimilationUnderConstraint_Test_Passed",
+ "claims": [
+  "H_AssimilationUnderConstraint"
+ ],
+ "room_refs": [
+  1947
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "351f7dd208eba224aa51d9075d4d0eeecc2ef63e6f2f39b056b1bea39982fc69"
+  }
+ ]
+}

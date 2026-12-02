@@ -1,0 +1,19 @@
+{
+ "expert": "17-statistics",
+ "name": "pid_risk_bound_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_PID_synergy_bounds"
+ ],
+ "room_refs": [
+  2504
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "11dc518d2db401e579c83fa5da325604a98459cf12bfd0fa49a8a8fa371bdf64"
+  }
+ ]
+}

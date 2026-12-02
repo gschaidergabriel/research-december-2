@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "risk_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "RiskDecayAssertionSuccess",
+ "claims": [
+  "H_ConvergentRisk"
+ ],
+ "room_refs": [
+  758
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "62aa6812044281048805ddd72728a36ab374c96e30e4ded1b20a1d172810ac52"
+  }
+ ]
+}

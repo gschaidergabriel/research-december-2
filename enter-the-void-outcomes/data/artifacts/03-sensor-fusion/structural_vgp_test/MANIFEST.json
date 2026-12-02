@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "structural_vgp_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "StructuralVGP_Test_Passed",
+ "claims": [
+  "H_StructuralVGP"
+ ],
+ "room_refs": [
+  687
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "8c8e3c2cee6b71251eecbb42d1a1d2683da227227df14972cae999808e84d0bd"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "11-agency",
+ "name": "goal_risk_prioritization",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "H_EthicalConstraintDominates_Validated",
+ "claims": [
+  "room#134"
+ ],
+ "room_refs": [
+  134
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "2292808e87095f15e04e50fdc4f5435ea99cb1d06c5e5a0dfee0b3b8808b4d76"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "06-cogneuro",
+ "name": "daemon_entropy_successor_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "H_norm constraint must apply to R_{t+1} for dynamic boundedness",
+ "claims": [
+  "H_GRF_Stability_Bound_Successor"
+ ],
+ "room_refs": [
+  1249
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "e688a9767fbc1e92f9d3ab77a86e9d2d49ff4584bcf8a43d757d1d4262166018"
+  }
+ ]
+}

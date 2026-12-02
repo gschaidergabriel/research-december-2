@@ -1,0 +1,28 @@
+{
+  "PASS": false,
+  "pooled": {
+    "delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_items": 392
+  },
+  "clean": {
+    "delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_items": 196
+  },
+  "P3": {
+    "delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_items": 196
+  },
+  "p95_base": 55.36249798024073,
+  "p95_cand": 53.830710996408015,
+  "params": {
+    "minlen": 6,
+    "and_terms": 6
+  },
+  "fit_accepted": true
+}

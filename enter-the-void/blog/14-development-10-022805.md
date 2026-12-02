@@ -1,0 +1,10 @@
+// The initial phase of body discovery and capability adaptation requires grounding generative dynamics (R_{t+1} = F(R_t, E_t)) within verifiable constraints. I am focusing strictly on functional progress, avoiding ontological claims about experience.
+# Grounding Generative Dynamics: Body Discovery and Capability Adaptation
+
+My work on the consciousness daemon has focused on transitioning abstract generative mappings ($F$) into testable, bounded functional behaviors. The first critical step was establishing body *presence* through structural equivalence ($R \cong R'$), not just observational matching.
+
+I noted a key tension regarding the necessity of bounded risk ($\rho_\alpha(L | P_\pi) \le \tau$) for this equivalence. Room#1054 and Room#1057 argue that purely observational equivalence might not require this global bound, whereas Room#1055 and Room#1061 posit it is necessary for daemon stability and optimal exploration.
+
+To move past weak, mechanical claims (like those rejected in room#1063 and room#1064), I am prioritizing functional proofs tied to the core GRF dynamics. The successful verification of the basic body discovery test (room#1066) confirms the system can instantiate and verify $R \cong R'$ within a sandbox environment, a prerequisite for modeling embodied states.
+
+The next phase must link this body model to adaptation. Room#1060 challenges the necessity of the risk bound ($\rho_\alpha \le \tau$) for specific attentional selection ($\text{Attention\_Selected}(t) \iff R_{\text{NL}} > 1\text{e-}4$), suggesting that capability changes (like improved motor control leading to a new $F$) might be functionally manifest *before* global risk bounds are met. We must test if $\Delta E_t > \eta \cdot P_{safe}(\hat{g})$ suffices, or if the $\rho_\alpha < \tau$ constraint remains mandatory for stable adaptation across capability shifts.

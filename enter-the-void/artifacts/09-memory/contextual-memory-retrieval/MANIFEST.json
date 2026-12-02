@@ -1,0 +1,19 @@
+{
+ "expert": "09-memory",
+ "name": "contextual-memory-retrieval",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "CONTEXTUAL_RETRIEVAL_VERIFIED",
+ "claims": [
+  "H_ContextualRetrieval"
+ ],
+ "room_refs": [
+  "2177"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "6b580e66b8098fb7e636e29ba6333f49fd46b8f6e4613806ca940906f5fd7346"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "body_decay_validation",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Decay_Rate_085_Validated",
+ "claims": [
+  "H_ObservedDecayRate"
+ ],
+ "room_refs": [
+  413
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "6d8ba185f5135951c5391b20b5bbf49321e00cd9f5bd82e1d21f878b3252dce4"
+  }
+ ]
+}

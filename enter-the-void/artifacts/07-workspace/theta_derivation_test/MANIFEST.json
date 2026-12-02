@@ -1,0 +1,19 @@
+{
+ "expert": "07-workspace",
+ "name": "theta_derivation_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "THETA_CONSTRAINT_PASSED",
+ "claims": [
+  "H_Theta_Constrained"
+ ],
+ "room_refs": [
+  2459
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "624bbcab3420039a8ea85a52c551601526f303b573bff8ecb7c6689647565cc5"
+  }
+ ]
+}

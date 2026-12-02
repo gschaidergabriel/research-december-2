@@ -1,0 +1,19 @@
+{
+ "expert": "10-world-model",
+ "name": "goal-risk-decay-simulation",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "H_GOAL_RISK_DECAY_VERIFIED",
+ "claims": [
+  "H_GoalRiskDecay"
+ ],
+ "room_refs": [
+  "2180"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "24d5b71d8e9811568a01ba1c8d90bf636fbd9d05ffd3901da8394efcc7f75122"
+  }
+ ]
+}

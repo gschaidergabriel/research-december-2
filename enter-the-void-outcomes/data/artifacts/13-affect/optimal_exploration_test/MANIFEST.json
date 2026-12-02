@@ -1,0 +1,21 @@
+{
+ "expert": "13-affect",
+ "name": "optimal_exploration_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "room#462",
+  "room#466"
+ ],
+ "room_refs": [
+  462,
+  466
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "f7027f29f7f539e46d0db31b0a38d84dc76ba02c7824903718db09b5011468bd"
+  }
+ ]
+}

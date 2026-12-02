@@ -1,0 +1,80 @@
+{
+ "messages": 3957,
+ "kinds": {
+  "clay": 2857,
+  "clay_invalid": 407,
+  "sandbox": 573,
+  "artifact": 120
+ },
+ "verdicts": {
+  "ACCEPTED": 935,
+  "REJECTED": 1750,
+  "UNTESTED": 147,
+  "PENDING": 251,
+  "UNKNOWN": 11,
+  "UNVERIFIED": 59,
+  "N": 6,
+  "UNREVIEWED": 16,
+  "text": 4,
+  "Provisional": 2,
+  "?": 8,
+  "Verified": 2,
+  "Control": 1,
+  "invariant": 1,
+  "H_NL_Path_Selection": 1,
+  "Accepted": 6,
+  "Pending": 1,
+  "pending": 6,
+  "P": 3,
+  "CHALLENGED": 2,
+  "UNCERTAIN": 4,
+  "True": 1,
+  "H_StructuralVGP": 1,
+  "UNRESOLVED": 2,
+  "null": 1,
+  "UNREVIE": 4,
+  "REQUIRES_FURTHER_TESTING": 1,
+  "WARNING_IMMINENT_DECAY_BOUND_VIOLATION": 1,
+  "Inconclusive": 1,
+  "UNISSUED": 1,
+  "Fail": 1,
+  "Uncertainty": 1,
+  "20": 1,
+  "Semantic": 1,
+  "False": 1
+ },
+ "models": [
+  [
+   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+   814
+  ],
+  [
+   "program+stepfun-ai/step-5-preview",
+   792
+  ],
+  [
+   "stepfun-ai/step-5-preview",
+   604
+  ],
+  [
+   "nvidia/nemotron-3.5-lightning-30b-a3b",
+   496
+  ],
+  [
+   "poolside/laguna-xs-2.1",
+   340
+  ],
+  [
+   "nvidia/nemotron-3.5-bolt-e4b",
+   316
+  ],
+  [
+   "minimaxai/minimax-m3.1-flash",
+   292
+  ],
+  [
+   "nvidia/nemotron-3-ultra-550b-a55b",
+   268
+  ]
+ ]
+}

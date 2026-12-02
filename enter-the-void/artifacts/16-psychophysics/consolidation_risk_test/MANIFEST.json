@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "consolidation_risk_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ConsolidationModulatesRisk"
+ ],
+ "room_refs": [
+  449
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "665dcd511dddbc8891d8ff0073c82af8af2e31e129dd295570ef2b34bb1deb95"
+  }
+ ]
+}

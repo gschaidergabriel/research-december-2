@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "risk_bound_convergence_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Risk bound constraint met",
+ "claims": [
+  "H_InputDrivenEquivalence"
+ ],
+ "room_refs": [
+  708
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4abd2ea86f9037470f6b210e780958c89b172db9294f60415d1a6c9c03132724"
+  }
+ ]
+}

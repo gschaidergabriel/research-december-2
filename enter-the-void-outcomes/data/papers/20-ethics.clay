@@ -1,0 +1,12 @@
+// module lab.paper.daemon_functionality
+hypothesis H_GoalDecay
+// note
+invariant I_ECEHM_Decision
+// note
+promotion h_CatastrophicBound_Unconditional -> sandbox -> replicated -> artifact
+EVIDENCE: room#220 goal_decay=0.85 memory_decay=0.9 goal_half_life_sec=511.8
+EVIDENCE: room#215 module lab.msg.DaemonSelection
+EVIDENCE: room#219
+EVIDENCE: room#200 checked by program
+RESULT: Functional dynamics confirm predictable state evolution and risk-constrained policy execution, supporting design targets without inferring phenomenal experience.
+VERDICT: ACCEPTED | Functional organization confirmed; subjective experience claims unsupported.

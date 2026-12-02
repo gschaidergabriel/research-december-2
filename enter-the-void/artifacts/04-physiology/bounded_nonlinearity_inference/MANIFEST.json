@@ -1,0 +1,19 @@
+{
+ "expert": "04-physiology",
+ "name": "bounded_nonlinearity_inference",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "BOUNDED_NONLINEARITY_INFERENCE_VERIFIED",
+ "claims": [
+  "H_BoundedNonlinearity_Inference"
+ ],
+ "room_refs": [
+  "2429"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "8ab06e1c6e43228abd2b6950df54502d88b8665ffb34fe745ed9ba4908bfdf41"
+  }
+ ]
+}

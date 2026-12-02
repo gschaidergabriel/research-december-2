@@ -1,0 +1,19 @@
+{
+ "expert": "09-memory",
+ "name": "episode_retrieval_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_EpisodeBoundaryNoveltySpike Test Passed",
+ "claims": [
+  "H_EpisodeBoundaryNoveltySpike"
+ ],
+ "room_refs": [
+  136
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "d9a8969048ae412caef808c839b625b4e95e6e8f83034da0c2480495f67c08bc"
+  }
+ ]
+}

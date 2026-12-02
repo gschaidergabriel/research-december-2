@@ -1,0 +1,20 @@
+{
+ "expert": "12-metacognition",
+ "name": "decay_check",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "DECAY_BOUND_CHECK_PASSED",
+ "claims": [
+  "H_DecaySafety"
+ ],
+ "room_refs": [
+  1917,
+  1924
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "39f44508978e8b569f830c0a1d55311bb6440c4a969b4ed248ad53b59625e073"
+  }
+ ]
+}

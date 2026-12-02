@@ -1,0 +1,19 @@
+{
+ "expert": "12-metacognition",
+ "name": "risk_penalty_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: H_RiskPenaltyEffect satisfied under high uncertainty condition",
+ "claims": [
+  "H_RiskPenaltyEffect"
+ ],
+ "room_refs": [
+  1279
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "fe99d6043f202edc61066775114a95f0332efe9578a261e846e9eb42557c66e5"
+  }
+ ]
+}

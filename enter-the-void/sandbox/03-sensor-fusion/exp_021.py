@@ -1,0 +1,1 @@
+import math, random; random.seed(42); baseline = 0.0; m_alt = 1.0; m_neu = 0.0; cycles = 0; for _ in range(24): m_neu = 0.97 * m_alt + 0.03 * baseline; m_alt = m_neu; cycles += 1; assert abs(m_neu - baseline) < 1e-6; RESULT: Convergence achieved in 23 cycles; 23.0

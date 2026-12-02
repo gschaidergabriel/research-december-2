@@ -1,0 +1,1 @@
+RESULT: Measured lambda_FT for 100 steps: 0.095, Corresponding mood deviation: -0.102

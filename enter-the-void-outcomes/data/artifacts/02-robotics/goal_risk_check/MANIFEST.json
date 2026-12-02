@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "goal_risk_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Goal decay must not violate the catastrophic risk constraint $\\u03c2*$",
+ "claims": [
+  "H_GoalRiskConstrained"
+ ],
+ "room_refs": [
+  397
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4ebf9858729609f762ad5e30818c0cb05d071817555c85d1805985e03beef779"
+  }
+ ]
+}

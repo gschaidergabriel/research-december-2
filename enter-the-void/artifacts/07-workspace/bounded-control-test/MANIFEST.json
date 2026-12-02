@@ -1,0 +1,19 @@
+{
+ "expert": "07-workspace",
+ "name": "bounded-control-test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_BoundedControl"
+ ],
+ "room_refs": [
+  432
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "5714f2db2507ced426c7fc4fdeb94ec3f69f04ec4c10eb68b3d0e9445f039f6f"
+  }
+ ]
+}

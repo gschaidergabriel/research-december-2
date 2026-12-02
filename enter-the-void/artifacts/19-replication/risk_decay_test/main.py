@@ -1,0 +1,1 @@
+def check_decay(rho_t, rho_t_plus_1):\n    return rho_t_plus_1 <= 0.95 * rho_t\n\n# Test case 1: Decay holds\nassert check_decay(1.0, 0.9) == True\n# Test case 2: Decay fails\nassert check_decay(1.0, 0.96) == False\n\nprint("RiskDecayAssertionSuccess")

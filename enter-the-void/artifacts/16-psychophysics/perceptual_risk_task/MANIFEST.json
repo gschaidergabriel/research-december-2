@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "perceptual_risk_task",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "H_PerceptualRiskIntegration constraint satisfied",
+ "claims": [
+  "h_PerceptualRiskIntegration"
+ ],
+ "room_refs": [
+  742
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "48ee8f4630fb7d51105d3410cd39a16cd58849c946ad01477d53273fd3aa1a4d"
+  }
+ ]
+}

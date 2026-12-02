@@ -1,0 +1,20 @@
+{
+ "expert": "16-psychophysics",
+ "name": "cross_modal_residual_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: H_CrossModal_RNL_Reduction confirmed via I_ResidualDiscriminationLink",
+ "claims": [
+  "H_CrossModal_RNL_Reduction"
+ ],
+ "room_refs": [
+  2215,
+  2232
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "235a8669f7540e61f9b4ca3340690ea522a119f06291720924971c5779e5c747"
+  }
+ ]
+}

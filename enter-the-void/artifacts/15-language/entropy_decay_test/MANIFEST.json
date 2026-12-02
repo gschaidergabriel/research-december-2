@@ -1,0 +1,21 @@
+{
+ "expert": "15-language",
+ "name": "entropy_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: H_ConsolidationDecay_verified",
+ "claims": [
+  "H_ConsolidationDecay"
+ ],
+ "room_refs": [
+  446,
+  452,
+  448
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4f476f2d40e4328412eb8502f0e43174d99533f5f33b430a61151cdaa7cd06ad"
+  }
+ ]
+}

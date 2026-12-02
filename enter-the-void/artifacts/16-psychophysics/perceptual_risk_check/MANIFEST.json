@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "perceptual_risk_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Constraint_Met",
+ "claims": [
+  "H_PerceptualRiskDominance"
+ ],
+ "room_refs": [
+  145
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "43f2326f927fe96659747ce0b528e1abb427915e506d4b3149128027cd0da758"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "expert": "15-language",
+ "name": "nl_residual_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_NL_Structure"
+ ],
+ "room_refs": [
+  764,
+  772,
+  773
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "1ea34f873c703ffa9200c309dba0dda591a8b828122b0629196658323069e167"
+  }
+ ]
+}

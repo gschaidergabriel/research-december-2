@@ -1,0 +1,1 @@
+RESULT: Avg_Activation=0.3124, Avg_Novelty=0.0117, Condition_Met_Last=False

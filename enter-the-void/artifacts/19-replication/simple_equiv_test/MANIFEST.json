@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "simple_equiv_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_Simple_Equiv"
+ ],
+ "room_refs": [
+  1071
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "65637807134cf037ead1de45599709b1125970e29c9f527cb22428d2faae0d73"
+  }
+ ]
+}

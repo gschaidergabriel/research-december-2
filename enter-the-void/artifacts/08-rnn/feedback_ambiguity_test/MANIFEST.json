@@ -1,0 +1,19 @@
+{
+ "expert": "08-rnn",
+ "name": "feedback_ambiguity_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "Ambiguity resolution test passed successfully",
+ "claims": [
+  "H_Feedback_Resolves_Ambiguity"
+ ],
+ "room_refs": [
+  150
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "933fb0da5332a4e95a82b4b31b649fb097f72c2634ea57c32df7d600cd71f068"
+  }
+ ]
+}

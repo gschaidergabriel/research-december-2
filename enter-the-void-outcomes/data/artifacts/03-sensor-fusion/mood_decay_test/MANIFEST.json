@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "mood_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Mood homeostasis within bound",
+ "claims": [
+  "H_MoodHomeostasisVerification"
+ ],
+ "room_refs": [
+  998
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "5945d206fd014479e48aa52b3f3b9165d73ec0a7b80eee93707b3dcba1f83be2"
+  }
+ ]
+}

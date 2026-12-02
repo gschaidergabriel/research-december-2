@@ -1,0 +1,22 @@
+{
+ "expert": "09-memory",
+ "name": "episode-boundary-simulation",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "EXPECT_MARKER: EPISODE_BOUNDARY_SIMULATION_SUCCESS",
+ "claims": [
+  "H_Episode_AttentionBound",
+  "I_ContextBinding"
+ ],
+ "room_refs": [
+  "2474",
+  "2499",
+  "2492"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "debe0697eba960ee78ad33d92f310281b21428f4ee5ac1a8a147453aeeb517ab"
+  }
+ ]
+}

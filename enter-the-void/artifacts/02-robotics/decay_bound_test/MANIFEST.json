@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "decay_bound_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "DECAY_BOUND_ASSERTIONS_PASSED",
+ "claims": [
+  "room#1852"
+ ],
+ "room_refs": [
+  1852
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4c6a78a348d2fd0d7575d422513bfbc1884adf63810d977be77fc514e8951814"
+  }
+ ]
+}

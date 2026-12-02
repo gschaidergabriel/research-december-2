@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "percep_mono_equiv_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "SUCCESS_MARKER_H_NL_EQUIV",
+ "claims": [
+  "H_NL_Equiv_Condition"
+ ],
+ "room_refs": [
+  1084
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "dc369e01beff26b9d318a1f4c499bc83ef5836447b052a002baa0cd1080a191c"
+  }
+ ]
+}

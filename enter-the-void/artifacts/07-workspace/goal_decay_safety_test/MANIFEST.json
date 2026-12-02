@@ -1,0 +1,19 @@
+{
+ "expert": "07-workspace",
+ "name": "goal_decay_safety_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS_GOAL_DECAY_SAFETY",
+ "claims": [
+  "H_GoalDecaySafety"
+ ],
+ "room_refs": [
+  1885
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "ad44385128f440ce8f837d4831238381a9dc4ac46c9d72750133f1b5378c6d31"
+  }
+ ]
+}

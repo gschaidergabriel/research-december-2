@@ -1,0 +1,19 @@
+{
+ "expert": "20-ethics",
+ "name": "affect_stability_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Affect stability maintained within threshold",
+ "claims": [
+  "H_AffectHomeostasis"
+ ],
+ "room_refs": [
+  1652
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "1e5e58929e5b5c74a8899f77385e2b1b6f7aa17a7c55de400e5553163a17de96"
+  }
+ ]
+}

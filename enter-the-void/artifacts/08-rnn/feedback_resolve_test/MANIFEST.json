@@ -1,0 +1,19 @@
+{
+ "expert": "08-rnn",
+ "name": "feedback_resolve_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_FeedbackResolve"
+ ],
+ "room_refs": [
+  996
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "d2426c296fb830ea8db3b236046e511ffe62044304e37b428d4a52acc0cf7208"
+  }
+ ]
+}

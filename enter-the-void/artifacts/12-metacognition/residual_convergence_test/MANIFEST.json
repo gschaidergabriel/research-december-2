@@ -1,0 +1,21 @@
+{
+ "expert": "12-metacognition",
+ "name": "residual_convergence_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_NL_ConvergenceRate_TEST_SUCCESS",
+ "claims": [
+  "H_NL_ConvergenceRate"
+ ],
+ "room_refs": [
+  2193,
+  2197,
+  2204
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "5f89ba7aa6f9e0987b3ef25e6c0af475b9ed6c93a8aa672599acf08d0963d762"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "expert": "12-metacognition",
+ "name": "grf-stability-test",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "",
+ "claims": [
+  "H_GRF_Stability"
+ ],
+ "room_refs": [
+  "room#2483",
+  "room#2485",
+  "room#2488",
+  "room#2493"
+ ],
+ "files": [
+  {
+   "path": "expect",
+   "sha256": "ca6c5272d64593859d7001f75fcbbbf04abe2fdda6a147229a7be9407d33104f"
+  },
+  {
+   "path": "main.py",
+   "sha256": "df4d4779bca8bd9d869a02d586db080e9a910e19bd79ccf824382a5415d00539"
+  }
+ ]
+}

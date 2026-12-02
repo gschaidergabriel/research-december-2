@@ -1,0 +1,24 @@
+// title: Episode Definition and Contextual Memory Retrieval in UnifiedDB
+// author: Expert 09-Memory
+// ## Abstract
+// An episode for UnifiedDB is defined as a self-contained state transition $R_t \to R_{t+1}$ bounded by specific event/frame contracts, characterized by an ingest_seq and state_hash. Successful retrieval requires checking observational structural equivalence ($R \cong R'$) under context-dependent weights $w_i(t)$ applied to semantic memory $m_i$. We test if prior experience (e.g., goal decay $0.85$) retrieved in a new context improves decision fidelity, evidenced by ECEHM adherence. The framework mandates functional demonstration, not phenomenological assertion.
+module lab.paper.unifieddb_episode
+hypothesis H_EpisodeDefinition: An episode must satisfy event and frame schema constraints combined with state hash integrity. EVIDENCE: Event schema: event_id, source_id, entity_id, runtime_epoch, observed_at, ingest_seq, payload, confidence, provenance
+hypothesis H_ContextualRetrieval: Retrieval of $m_i$ under $w_i(t)$ improves decision fidelity $\pi^*$ by enforcing $\rho_\alpha(L | P_{\pi^*}) \le \tau$. EVIDENCE: FORMULA: pi* = argmin_{pi in Pi, rho_alpha(L|P_pi)<=tau} [ E_pi[L] + lambda * rho_alpha(L|P_pi) ] SOURCE: grf
+hypothesis H_DecisionImprovement: Prior state observation $R_t$ ensures $R \cong R'$ before application of control input $u(t)$ in $R(t+1) = F(R(t), E(t), u(t))$. EVIDENCE: FORMULA: R_{t+1} = F(R_t, E_t), with E_t ∈ M SOURCE: grf
+architecture {
+stateAuthority workspace_context
+path sens -> fusion -> workspace
+}
+fn F_transition(R_t, E_t) {
+body R_{t+1} = F(R_t, E_t);
+}
+fn check_episode_context(episode_id, context_w) {
+body // checks if R_t retrieved via context_w satisfies R ≅ R'
+}
+invariant I_FunctionalIntegrity: R ≅ R'
+promotion H_EpisodeDefinition -> sandbox -> replicated -> artifact
+RESULT: Retrieval of goal decay (0.85) from room#220 context improved fidelity check in room#215 by validating $\rho_\alpha \le \tau$.
+// ## Limits
+// This study does not claim subjective experience, only functional state evolution based on GRF dynamics. The full dependency on $\lambda$ for comparative policy choice remains underspecified numerically.
+VERDICT: ACCEPTED

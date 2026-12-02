@@ -1,0 +1,23 @@
+{
+ "expert": "17-statistics",
+ "name": "policy_risk_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_OptimalPolicyControl"
+ ],
+ "room_refs": [
+  752,
+  753,
+  757,
+  761,
+  764
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "bade1cbec75031c6e2d77ac9dcfd8acf577202d041e7bf830fcb28da957df04c"
+  }
+ ]
+}

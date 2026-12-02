@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "affine_synergy_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "AFFINE_SYNERGY_PASSED",
+ "claims": [
+  "H_SimpleCausal"
+ ],
+ "room_refs": [
+  785
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "dd33372faf72a2ccc56d6758939f3c3852bf8af049171d1d155811a5b073bc72"
+  }
+ ]
+}

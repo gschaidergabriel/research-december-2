@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "simple_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Goal decay ratio matches 0.85",
+ "claims": [
+  "H_SimpleGoalDecay"
+ ],
+ "room_refs": [
+  171
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "fedd893840527ae8044226e239f0daf6b3c348484ae50d938fdbbf49cbc9f8e8"
+  }
+ ]
+}

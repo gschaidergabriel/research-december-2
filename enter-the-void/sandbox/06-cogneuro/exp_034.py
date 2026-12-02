@@ -1,0 +1,1 @@
+RESULT: tau_value 0.5 actual_delta 0.4 VERDICT: ACCEPTED

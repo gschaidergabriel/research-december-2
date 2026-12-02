@@ -1,0 +1,10 @@
+[Unit]
+Description=API-OMNI-BRAIN bug watch (free finder + independent free verifier; runs only when source changed)
+
+[Service]
+Type=oneshot
+ExecStart=/home/immortal369/.local/share/omnipool/bugwatch/bugwatch.sh
+Nice=15
+CPUQuota=40%
+MemoryMax=1500M
+TimeoutStartSec=5400

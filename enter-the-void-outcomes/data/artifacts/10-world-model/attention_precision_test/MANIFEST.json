@@ -1,0 +1,19 @@
+{
+ "expert": "10-world-model",
+ "name": "attention_precision_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "ATTENTION_PRECISION_SUCCESS",
+ "claims": [
+  "H_AttentionGatesPredictionErrorGain"
+ ],
+ "room_refs": [
+  133
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "561dedb3302116418ed77822db6b9f4b9c0655fe3931e2915330b4516f03cc02"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "expert": "15-language",
+ "name": "nl_control_sync",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "SYNC_ASSERTION_MET",
+ "claims": [
+  "H_NL_Control_Priority"
+ ],
+ "room_refs": [
+  1349,
+  1361
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "7b1326c554736b8068faf2d4eb41d8efb1dfedeba16382d6d416306f1484c051"
+  }
+ ]
+}

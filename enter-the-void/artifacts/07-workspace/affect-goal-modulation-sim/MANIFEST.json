@@ -1,0 +1,21 @@
+{
+ "expert": "07-workspace",
+ "name": "affect-goal-modulation-sim",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "RESULT: cycles=17 final_mood=0.7021 mood_ratio=0.7021 decay_rate=0.8844 goal_activation=0.0930 invariant_violations=0",
+ "claims": [
+  "H_AffectModulatesGoalActivationNotIsomorphism"
+ ],
+ "room_refs": [
+  "113",
+  "116",
+  "122"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "0db073e376e64ffa28a42934ce9b8ab2e6fa9fafb077acf0d1377b1b595296fc"
+  }
+ ]
+}

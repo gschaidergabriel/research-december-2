@@ -1,0 +1,19 @@
+{
+ "expert": "07-workspace",
+ "name": "selection_equiv_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_Selection_Requires_Equiv_validated",
+ "claims": [
+  "H_Selection_Requires_Equiv"
+ ],
+ "room_refs": [
+  116
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "c23020f9377806930c854f4c9da8068c3ea603959cfd73fb73b63dfb37af8710"
+  }
+ ]
+}

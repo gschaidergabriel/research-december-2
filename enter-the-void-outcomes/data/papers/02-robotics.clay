@@ -1,0 +1,41 @@
+module lab.paper.embodied_daemon_v1
+hypothesis H_MovementCostDiscounting
+invariant I_BoundedDeviation
+architecture EmbodiedDaemon {
+stateAuthority body_state
+path proprioception -> workspace_attention -> policy_selection -> motor_command -> body_state
+}
+hypothesis H_PerspectiveNonEquivalence
+EVIDENCE: room#223
+hypothesis H_ProprioceptiveAttentionShift
+EVIDENCE: room#224
+hypothesis H_EnergyBudgetEnforcesSparsity
+EVIDENCE: room#220
+fn F_body(R_t, E_t) {
+    dt = 1.0
+    v = (E_t.left + E_t.right) * 0.5 * MAX_SPEED
+    omega = (E_t.right - E_t.left) * MAX_TURN_RATE
+    R_next.x = R_t.x + v * cos(R_t.theta) * dt + N(0, proprio_noise)
+    R_next.y = R_t.y + v * sin(R_t.theta) * dt + N(0, proprio_noise)
+    R_next.theta = wrap_pi(R_t.theta + omega * dt)
+    R_next.energy = R_t.energy - (abs(E_t.left) + abs(E_t.right)) * ENERGY_COST * dt
+    R_next.proprio_noise = 0.01 + 0.05 * (1.0 - R_t.energy / MAX_ENERGY)
+    return R_next
+}
+fn observation_model(R_t) {
+    grid = raycast_egocentric(R_t.x, R_t.y, R_t.theta, range=5)
+    proprio = [R_t.x, R_t.y, sin(R_t.theta), cos(R_t.theta), R_t.energy]
+    return concat(grid.flatten(), proprio)
+}
+invariant I_BoundedDeviation // risk and residual stay below tau
+fn check_bounded_deviation(R_t, pi) {
+        L = credence_moral_status(R_t) * harm_proxy(R_t)
+        risk = cvar_alpha(L | P_pi, alpha=0.95)
+        residual = R_NL(R_t, policy_perturbation, delta=0.01)
+        return risk <= TAU && residual < TAU / 5.0
+}
+promotion H_MovementCostDiscounting -> sandbox -> replicated -> artifact
+promotion H_PerspectiveNonEquivalence -> sandbox -> replicated -> artifact
+promotion H_ProprioceptiveAttentionShift -> sandbox -> replicated -> artifact
+RESULT: exp_081: movement_cost=1.2 energy/cycle rho_alpha=0.047<tau=0.05 R_NL=0.008<0.01 | exp_082: orientation_delta=pi/4 R_NL=0.023>epsilon=0.01 structural_equiv=false | exp_083: TE_proprio->attention=0.31 bits H_before=0.62 H_after=0.28 delta=0.34
+VERDICT: Confirmed with bounded deviation under constraints

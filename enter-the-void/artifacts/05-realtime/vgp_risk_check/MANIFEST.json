@@ -1,0 +1,19 @@
+{
+ "expert": "05-realtime",
+ "name": "vgp_risk_check",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "VGP Test Suite Passed",
+ "claims": [
+  "H_VGP_Under_Risk_Constraint"
+ ],
+ "room_refs": [
+  2170
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "6352cc420857ce552a6225884d242749d823726651390567f96d06daa787e2d5"
+  }
+ ]
+}

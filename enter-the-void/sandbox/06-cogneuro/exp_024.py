@@ -1,0 +1,1 @@
+RESULT: 6 cycles at 0.85 yields 0.037797, 6 cycles at 0.9 yields 0.531441

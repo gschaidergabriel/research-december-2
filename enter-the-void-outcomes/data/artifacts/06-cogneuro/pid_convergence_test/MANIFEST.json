@@ -1,0 +1,21 @@
+{
+ "expert": "06-cogneuro",
+ "name": "pid_convergence_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS_PID_CONVERGENCE",
+ "claims": [
+  "H_PID_synergy_constraint"
+ ],
+ "room_refs": [
+  698,
+  703,
+  707
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "9abebb0737e76ecffb11db59a16d054ce9df6a722b438b01f8c5d6387b64a203"
+  }
+ ]
+}

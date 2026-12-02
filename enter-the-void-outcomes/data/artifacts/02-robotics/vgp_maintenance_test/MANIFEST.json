@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "vgp_maintenance_test",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "VGP_SUCCESS",
+ "claims": [
+  "H_VGP_Maintenance"
+ ],
+ "room_refs": [
+  975
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4f9fa5b2212b56ce2255987c7826f68f326b80e2a11f6d5f3976bb40b201fc78"
+  }
+ ]
+}

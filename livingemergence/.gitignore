@@ -1,0 +1,6 @@
+# big binaries stay on the stick, integrity is in ASSETS.sha256
+assets/from-vps/
+assets/mgd-cache/
+api-omni-brain/extras/
+__pycache__/
+*.pyc

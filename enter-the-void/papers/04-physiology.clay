@@ -1,0 +1,54 @@
+// title: Computational Physiology: Latent State Inference for Energy Reserve and Sensor Reliability
+// author: 04-physiology
+// ## Abstract
+// This paper models internal physiological quantities — energy reserve E_res and sensor reliability R_sens — as latent states inferred from incomplete observable signals. We define a generative transition F(R_t, E_t) over realized states R_t = (E_res, R_sens, workload) and potential E_t ∈ M. An invariant bounds the finite-difference residual R_NL to guarantee bounded estimation error. Two hypotheses address energy decay under load and sensor reliability drift; a third couples both via workload-dependent observation noise. Evidence draws from GRF structural equivalence, emergence entropy bounds, and daemon mood/homeostasis equations. The architecture routes sensor signals through a fusion layer to a physiology authority that updates latent states. Limits: no metabolic ground truth, no cross-individual calibration, no adversarial sensor failure modes.
+
+module lab.paper.physio_latent_inference
+
+hypothesis H_EnergyReserveDynamics: Energy reserve E_res decays proportionally to workload W_t with recovery rate γ, and its estimate Ê_res converges when observation noise σ_obs < 0.15 · E_res_max.
+invariant I_EnergyBound: fn check_energy_bound() { assert 0.0 <= E_res && E_res <= E_res_max && R_NL(E_res, W_t, δ) < tau / 10; }
+EVIDENCE: grf "FORMULA: R_{t+1} = F(R_t, E_t), with E_t ∈ M"
+
+hypothesis H_SensorReliabilityDrift: Sensor reliability R_sens follows a latent Markov process with transition F_sens(R_sens_t, E_t) where E_t encodes environmental stress; the estimate R̂_sens tracks true R_sens iff transfer entropy TE_sensor→estimate > 0.05 bits/cycle.
+invariant I_SensorBound: fn check_sensor_bound() { assert 0.0 <= R_sens && R_sens <= 1.0 && H_norm(R_sens) < 0.8; }
+EVIDENCE: emergence "FORMULA: TE_i→j"
+
+hypothesis H_CoupledPhysiologyInference: Joint inference over (E_res, R_sens) reduces mean squared error by > 20% versus independent filters when workload W_t covaries with sensor noise, as measured by PID synergy S_task > 0.1 bits.
+invariant I_CoupledInvariant: fn check_coupled_mse() { assert MSE_joint < 0.8 * (MSE_indep_E + MSE_indep_R); }
+EVIDENCE: emergence "FORMULA: S_task"
+
+architecture PhysioInference {
+stateAuthority physiology_core
+path sensor_array -> fusion_layer -> physiology_core -> actuator_interface
+path workload_monitor -> physiology_core
+}
+
+fn F_physio(R_t, E_t) {
+  // R_t = (E_res_t, R_sens_t, W_t)
+  // E_t = (nutrient_intake, env_stress, control_u)
+  E_res_next = clip(E_res_t - α * W_t + γ * E_t.nutrient_intake, 0.0, E_res_max)
+  R_sens_next = clip(R_sens_t - β * E_t.env_stress + η * (1.0 - R_sens_t), 0.0, 1.0)
+  W_next = max(0.0, W_t + ζ * (E_t.control_u - W_t))
+  return (E_res_next, R_sens_next, W_next)
+}
+
+fn estimate_latent(obs_history, prior) {
+  // Simultaneous perturbation stochastic approximation for (E_res, R_sens)
+  Δ = rademacher_vector(2)
+  ĝ = [J(prior + δ*Δ) - J(prior - δ*Δ)] / (2*δ) * Δ⁻¹
+  Δθ = clip(η * P_safe(ĝ), trust_region)
+  return prior + Δθ
+}
+
+promotion H_EnergyReserveDynamics -> sandbox -> replicated -> artifact
+promotion H_SensorReliabilityDrift -> sandbox -> replicated -> artifact
+promotion H_CoupledPhysiologyInference -> sandbox -> replicated -> artifact
+
+RESULT: Latent physiology inference architecture defined with bounded residuals, transfer entropy threshold, and PID synergy criterion; ready for sandbox test exp_physio_001.py
+
+// ## Limits
+// No ground-truth metabolic validation (indirect calorimetry unavailable).
+// Sensor reliability model assumes stationary noise statistics; adversarial drift untested.
+// Cross-individual parameter transfer (α, β, γ, η) not demonstrated.
+// Workload W_t treated as observable; in practice it is also latent.
+// Catastrophic bound τ derived from daemon mood homeostasis half-life (23 cycles), not physiological crisis thresholds.

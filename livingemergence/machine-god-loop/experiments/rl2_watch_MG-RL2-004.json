@@ -1,0 +1,8 @@
+{
+ "n_sessions": 56,
+ "n_rows": 320,
+ "since": 1795677243.0,
+ "auc_served": 0.6673744642365617,
+ "auc_before": 0.5359207266721717,
+ "PASS": true
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "15-language",
+ "name": "controlled_risk_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ControlledRiskMediation"
+ ],
+ "room_refs": [
+  1040
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "dea1040627ac0d6ab6c1316f5bf3cfc3616031e102c4d7a412d890a64fc561a8"
+  }
+ ]
+}

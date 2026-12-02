@@ -1,0 +1,20 @@
+{
+ "expert": "09-memory",
+ "name": "contextual_retrieval_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ContextualRetrieval"
+ ],
+ "room_refs": [
+  982,
+  991
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "db87701a5abdedd88b58866784006674cb732b77df48f4c9e85e1d4568e19153"
+  }
+ ]
+}

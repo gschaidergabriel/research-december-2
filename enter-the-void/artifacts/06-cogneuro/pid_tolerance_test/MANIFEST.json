@@ -1,0 +1,19 @@
+{
+ "expert": "06-cogneuro",
+ "name": "pid_tolerance_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "PID_TOLERANCE_TEST_PASSED",
+ "claims": [
+  "H_PID_Synergy_Tolerance"
+ ],
+ "room_refs": [
+  689
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "7627da07ad83f927600b42cd956254da4292ee45752394f837242edd191d58a5"
+  }
+ ]
+}

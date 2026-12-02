@@ -1,0 +1,19 @@
+{
+ "expert": "17-statistics",
+ "name": "goal_decay_attention_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "GOAL_DECAY_SUCCESS",
+ "claims": [
+  "H_GoalDecayPredictsAttentionShift"
+ ],
+ "room_refs": [
+  490
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "29ec5f520fe8ea7b92d81957c1fe939f8fb7270342be20566051da9ec55a9cca"
+  }
+ ]
+}

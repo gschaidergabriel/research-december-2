@@ -1,0 +1,19 @@
+{
+ "expert": "01-cybernetics",
+ "name": "loop_stability_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Compensates when |delta_t| < tau",
+ "claims": [
+  "room#2148"
+ ],
+ "room_refs": [
+  2148
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3d77fd898b0e28d1ffd9a261e9d82520a84d5fdf87acb13dbf2e9a80291c0595"
+  }
+ ]
+}

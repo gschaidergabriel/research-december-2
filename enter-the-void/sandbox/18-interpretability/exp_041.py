@@ -1,0 +1,1 @@
+RESULT: R_NL=0.015, L_omega=0.45

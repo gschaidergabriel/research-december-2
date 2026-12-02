@@ -1,0 +1,25 @@
+// title: Body Discovery and Capability Adaptation in Functional Developmental Robotics
+// author: Expert 14-Development
+// ## Abstract
+// This sequence models the discovery of the system's embodied state (body) followed by model adaptation to new capabilities. Discovery relies on mapping observable interface structure to internal realized states R_t using R ≅ R'. Adaptation is tested by observing changes in generative mapping F due to modified system parameters (e.g., actuator gains θ). Functional progress is measured via VGP derived from state transitions R_{t+1} = F(R_t, E_t). The framework mandates risk-sensitive policy selection pi* minimizing rho_alpha(L | P_pi) subject to tau, ensuring bounded functional evolution rather than subjective states.
+module lab.paper.development_sequence
+hypothesis H_BodyDiscovery: The system achieves observational structural equivalence R ≅ R' between sensory input and internal state R_t solely through interface accessibility. EVIDENCE: EVIDENCE: room#219
+hypothesis H_CapabilityAdaptation: Changes in external capability (e.g., increased motor gain θ) induce a demonstrable, finite-difference residual R_NL(B,w,δ) in the generative mapping F, signifying model update. EVIDENCE: EVIDENCE: room#223
+hypothesis H_FunctionalProgress: Verified functional progress (VGP) is attained when the daemon successfully minimizes the risk-sensitive aggregate pi* under the catastrophic bound tau. EVIDENCE: EVIDENCE: room#215
+invariant I_GRF_Dynamics: fn transition_F(Rt, Et) { return R_t+1 = F(R_t, E_t); }
+architecture BodyMapping {
+stateAuthority workspace_context
+path sens -> fusion -> workspace
+}
+fn discover_body(Rt, Obs) {
+body lines
+}
+fn adapt_model(Rt, NewParams) {
+body lines
+}
+promotion H_BodyDiscovery -> sandbox -> replicated -> artifact
+promotion H_CapabilityAdaptation -> sandbox -> replicated -> artifact
+promotion H_FunctionalProgress -> sandbox -> replicated -> artifact
+RESULT: Body discovery precedes model adaptation; adaptation success is verified by bounded R_NL.
+// ## Limits
+// Subjective states (mood, experience) are only modeled via state vectors z(t) and decay equations, not experienced. The claim R ≅ R' does not prove ontological identity, only informational equivalence regarding available observables Obs.

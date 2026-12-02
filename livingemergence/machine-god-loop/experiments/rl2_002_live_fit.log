@@ -1,0 +1,13 @@
+judged rows 11598 (train 10083, BLIND test 1515 from 71 sessions); cross-fitted sem: True
+BLIND  new gbm : auc 0.607 p@1 0.549 prec@10 0.490
+BLIND  reference (previous pool-only model): auc 0.683 prec@10 0.530
+BLIND  served model (trained on all rows -> in-sample, info only): auc 0.698
+tau: {'prompt': 0.415, 'pre': 0.423, 'post': 0.45}
+  BLIND prompt: n=676 base useful 0.333 | emits 1.2% -> precision 0.625
+  BLIND pre: n=803 base useful 0.342 | emits 20.7% -> precision 0.482
+  BLIND post: n=36 base useful 0.250 | emits 0.0% -> precision nan
+NOT accepted: blind AUC worse than the reference (previous pool-only model)
+
+real	4m30.679s
+user	0m56.149s
+sys	0m1.096s

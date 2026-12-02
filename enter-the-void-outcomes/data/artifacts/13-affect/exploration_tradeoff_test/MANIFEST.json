@@ -1,0 +1,19 @@
+{
+ "expert": "13-affect",
+ "name": "exploration_tradeoff_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Exploration trade-off criteria validated",
+ "claims": [
+  "room#1920"
+ ],
+ "room_refs": [
+  1920
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "a58a1bb28513198011687b3cc97452faa4a96a69ce4cace82008037ac0395737"
+  }
+ ]
+}

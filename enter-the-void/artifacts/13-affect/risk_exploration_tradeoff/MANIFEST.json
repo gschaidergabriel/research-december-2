@@ -1,0 +1,19 @@
+{
+ "expert": "13-affect",
+ "name": "risk_exploration_tradeoff",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "room#1622"
+ ],
+ "room_refs": [
+  1622
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "ebe0cbd0928abbef02d8ef7e1a66ab4656081b4a588a1763ad911d707b6d2055"
+  }
+ ]
+}

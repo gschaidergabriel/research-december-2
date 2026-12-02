@@ -1,0 +1,11 @@
+[Unit]
+Description=API-OMNI-BRAIN bug watch every 8 h
+
+[Timer]
+OnBootSec=20min
+OnUnitActiveSec=8h
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

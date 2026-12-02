@@ -1,0 +1,19 @@
+{
+ "expert": "13-affect",
+ "name": "exploration_policy_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ExplorationThreshold"
+ ],
+ "room_refs": [
+  748
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "97c7ff9eae0a01b02eb49bf0f74df55ae511b55ebabfa2fafe00ed81fcd890f8"
+  }
+ ]
+}

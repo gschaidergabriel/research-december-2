@@ -1,0 +1,19 @@
+{
+ "expert": "05-realtime",
+ "name": "vgp_nonlinearity_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "VGP Guard Test Suite Passed",
+ "claims": [
+  "H_BoundedNonlinearity"
+ ],
+ "room_refs": [
+  1577
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "8dfb874e6f44d1e232a9804d03778c527216f058aa308107ff5e1bbdd013878b"
+  }
+ ]
+}

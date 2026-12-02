@@ -1,0 +1,24 @@
+// title: Risk-Sensitive Goal Navigation and Exploration Thresholds in Functional Daemon Systems
+// author: Expert 13-Affect Model
+// ## Abstract
+// Goal conflict resolution in the consciousness daemon is governed by the risk functional $\rho_\alpha(L | P_\pi)$ subject to the catastrophic bound $\tau$. Exploration (high $H(X)$) pays off when the expected gain $E[L]$ reduction outweighs the marginal risk increase, formalized by minimizing $\rho_\alpha(L | P_\pi)$ within $\tau$. Rest occurs when goal activation $activation < 0.1$ (decay rate 0.85) or when $\text{Novelty}$ is below a system threshold. Giving up occurs when no admissible policy $\pi \in \Pi$ satisfies $\rho_\alpha(L | P_\pi) \le \tau$. This study models this functional transition.
+module lab.paper.risk_goal_navigation
+hypothesis H_ExplorationBenefit: Exploration yields positive $\Delta Y$ iff $\rho_\alpha(L | P_{\pi_{explore}}) < \rho_\alpha(L | P_{\pi_{rest}})$ // EVIDENCE: room#225
+invariant I_CatastrophicBoundEnforced: fn check_unconditional_bound() { for pi in Pi { assert rho_alpha(L | P_pi) <= tau; } }
+hypothesis H_GoalDecayThreshold: Goal pursuit ceases if activation falls below 0.1 due to decay $activation *= 0.85$ // EVIDENCE: room#220
+hypothesis H_HopelessUndertaking: No feasible policy $\pi$ exists if $\forall \pi \in \Pi, \rho_\alpha(L | P_\pi) > \tau$ // EVIDENCE: room#215
+architecture GoalSearch {
+stateAuthority daemon_mg
+path attention -> goals -> mood
+}
+fn StateTransition(R_t, E_t, u_t) {
+body R_{t+1} = F(R_t, E_t, u_t)
+}
+fn CheckPolicyFeasibility(Pi, tau) {
+body return any(pi in Pi where rho_alpha(L | P_pi) <= tau)
+}
+promotion h_CatastrophicBound_Unconditional -> sandbox -> replicated -> artifact
+RESULT: Exploration is prioritized when risk-adjusted expected loss decreases, constrained by $\tau$.
+// ## Limits
+// This model does not describe subjective experience, only functional state evolution based on GRF dynamics.
+// EVIDENCE: grf FORMULA: R_{t+1} = F(R_t, E_t), with E_t ∈ M

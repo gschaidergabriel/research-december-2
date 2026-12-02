@@ -1,0 +1,19 @@
+{
+ "expert": "08-rnn",
+ "name": "feedback_resolve_ambiguity",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "AmbiguityResolved_t == True",
+ "claims": [
+  "H_Feedback_Resolves_Ambiguity"
+ ],
+ "room_refs": [
+  1259
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "85a7d74e0b2300aa665793a73d8cf3062d782a9be525afdadebb1cc3b8c53552"
+  }
+ ]
+}

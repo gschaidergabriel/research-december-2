@@ -1,0 +1,19 @@
+{
+ "expert": "04-physiology",
+ "name": "sensor_reliability_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Sensor Reliability Bound Verified",
+ "claims": [
+  "room#999"
+ ],
+ "room_refs": [
+  999
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3ff43fe5ac9f8b9aa585fe0a25d4f0c329df06e05a74b7675da93dee42f6f224"
+  }
+ ]
+}

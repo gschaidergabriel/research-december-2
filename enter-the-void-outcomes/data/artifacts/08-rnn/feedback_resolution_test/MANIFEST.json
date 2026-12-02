@@ -1,0 +1,19 @@
+{
+ "expert": "08-rnn",
+ "name": "feedback_resolution_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_FeedbackResolution verified: Convergence is achieved when structural equivalence is jointly constrained by the risk bo",
+ "claims": [
+  "H_FeedbackResolution"
+ ],
+ "room_refs": [
+  727
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "d737ae9a124eeef732e3e70aefb969845ec644823a9a4df218909232716747c4"
+  }
+ ]
+}

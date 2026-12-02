@@ -1,0 +1,19 @@
+{
+ "expert": "11-agency",
+ "name": "goal_decay_safety_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "GOAL_DECAY_SAFETY_TEST_PASSED",
+ "claims": [
+  "H_GoalDecaySafety"
+ ],
+ "room_refs": [
+  1901
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "72e4ccbebdcb9f698237cb37150dbc7419f65b4f5583aef2928f026e91985caf"
+  }
+ ]
+}

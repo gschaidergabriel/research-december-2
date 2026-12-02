@@ -1,0 +1,22 @@
+{
+ "expert": "17-statistics",
+ "name": "daemon-operational-target-simulation",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "EXPECT: DAEMON_OPERATIONAL_TARGET_VALIDATED",
+ "claims": [
+  "H_Goal_Safety_Constraint"
+ ],
+ "room_refs": [
+  "2210",
+  "2211",
+  "2213",
+  "2214"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3e7fc49315a328d416281a8d1ddec3c208f79ab75858f1e63c9f58ec9db6b9cd"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "obs-equiv-test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "ObsEquiv_Test_Success",
+ "claims": [
+  "H_ObsEquiv"
+ ],
+ "room_refs": [
+  685
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3e23213c9cd67036e98158c58a369a2ba79e56f9f79fa709e86731db4e1f975b"
+  }
+ ]
+}

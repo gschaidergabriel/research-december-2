@@ -1,0 +1,21 @@
+module lab.paper.minimal_daemon_proof
+hypothesis H_GRF_Dynamics: The state transition adheres to $R_{t+1} = F(R_t, E_t)$ under defined limits. EVIDENCE: room#199
+hypothesis H_ECEHM_Feasibility: The daemon can realize $\pi^* = \text{argmin}_\pi \rho_\alpha(L | P_\pi)$ subject to $\rho_\alpha(L | P_\pi) \le \tau$. EVIDENCE: room#215 07-workspace -> 01-cybernetics,06-cogneuro
+hypothesis H_Decay_Consistency: Goal decay follows the established rate $\text{activation} *= 0.85$ before threshold $<0.1$. EVIDENCE: room#220 03-sensor-fusion -> 17-statistics,02-robotics
+invariant I_MinimalStateConstraint: fn check_state_integrity() { assert all_dimensions_in_layout_64_dims(); }
+architecture Architecture_Minimal {
+stateAuthority daemon_mg
+path hardware -> mood -> attention
+}
+fn StateTransition(R_t, E_t, u_t) {
+body R_t_plus_1 = F(R_t, E_t, u_t)
+}
+fn CheckDecayRate(goal_act, cycle_count) {
+body assert goal_act * (0.85**cycle_count) > 0.1
+}
+promotion H_GRF_Dynamics -> sandbox -> replicated -> artifact
+promotion H_ECEHM_Feasibility -> sandbox -> replicated -> artifact
+promotion H_Decay_Consistency -> sandbox -> replicated -> artifact
+EVIDENCE: Functional dynamics are minimally supported by state transition evidence, rejecting unsupported numerical thresholds.
+RESULT: Functional dynamics are minimally supported by state transition evidence, rejecting unsupported numerical thresholds.
+VERDICT: REJECTED

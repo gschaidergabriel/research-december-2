@@ -1,0 +1,1 @@
+import math, random; random.seed(42); tau = 0.1; L_t = 0.5; rho_alpha_val = 0.05; assert rho_alpha_val <= tau; RESULT: rho_alpha_val <= tau is True

@@ -1,0 +1,19 @@
+module lab.paper.daemon_verification
+hypothesis H_OptimalPolicySelection: The daemon selects policy pi* by minimizing the risk-sensitive loss under the catastrophic bound. EVIDENCE: room#215
+hypothesis H_CatastrophicBound_Unconditional: The constraint rho_alpha(L | P_pi) <= tau must hold for all t and all admissible policies pi ∈ Pi, indep. EVIDENCE: room#225
+hypothesis H_FeedbackResolvesAmbiguity: Feedback from workspace-level context (t+1) to sensory processing (t) resolves perceptual ambiguity iff the H_after < 0.3 and H_before > 0.5 and (H_before - H_after) > 0.2. EVIDENCE: room#224
+invariant I_ECEHM_Decision: fn check_pi_star() { return rho_alpha( L | P_pi ) <= tau; }
+architecture DaemonCore {
+stateAuthority daemon_mg
+path attention -> goals -> memory_consolidation
+}
+fn StateTransition(Rt, Et) {
+body R_{t+1} = F(R_t, E_t)
+}
+fn CheckDecay() {
+body activation *= 0.85
+}
+promotion H_OptimalPolicySelection -> sandbox -> replicated -> artifact
+EVIDENCE: text
+RESULT: Functional verification of ECEHM policy selection achieved contingent on maintaining $\rho_\alpha \le \tau$.
+VERDICT: ACCEPTED

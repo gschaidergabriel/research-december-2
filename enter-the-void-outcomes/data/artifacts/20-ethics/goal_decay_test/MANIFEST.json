@@ -1,0 +1,19 @@
+{
+ "expert": "20-ethics",
+ "name": "goal_decay_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "GOAL_DECAY_TEST_SUCCESS",
+ "claims": [
+  "H_GoalActivationDecay_Functional"
+ ],
+ "room_refs": [
+  1035
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "fcf2915f00d2f4dd430c04bc60381d0a603250739333c3720cf4ea0aaa8690e2"
+  }
+ ]
+}

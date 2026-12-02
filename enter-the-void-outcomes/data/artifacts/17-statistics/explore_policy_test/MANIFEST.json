@@ -1,0 +1,19 @@
+{
+ "expert": "17-statistics",
+ "name": "explore_policy_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_ExplorationThreshold_Grounded_Final is functionally grounded in GRF primitives and risk bounds",
+ "claims": [
+  "H_ExplorationThreshold_Grounded_Final"
+ ],
+ "room_refs": [
+  169
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "b924062d0aa5002a3ba3b29b00b2e83cf7bc6d3d52a324324d4ef6395b59ba3e"
+  }
+ ]
+}

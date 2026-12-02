@@ -1,0 +1,19 @@
+{
+ "expert": "11-agency",
+ "name": "goal_stability_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "GOAL_STABLE_VERIFIED",
+ "claims": [
+  "H_Goal_Stabilization"
+ ],
+ "room_refs": [
+  1271
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "c21fce6c3d9fb5f0e2b9b64bc6bb316cbb94020f30500083c69efa6af9554f3d"
+  }
+ ]
+}

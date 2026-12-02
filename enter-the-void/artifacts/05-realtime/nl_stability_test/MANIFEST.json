@@ -1,0 +1,19 @@
+{
+ "expert": "05-realtime",
+ "name": "nl_stability_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS_H_NL_STABILITY",
+ "claims": [
+  "H_NL_Stability"
+ ],
+ "room_refs": [
+  417
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "bd1998d786261ca69b59bc97d88d0caf9bc5aae8baedce381cd42bf683f166ba"
+  }
+ ]
+}

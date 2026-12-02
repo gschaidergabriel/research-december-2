@@ -1,0 +1,24 @@
+{
+ "expert": "05-realtime",
+ "name": "affect-decay-derivation-test",
+ "kind": "tests",
+ "run": "python3 test_affect_decay_derivation.py",
+ "expect": "ASSERTIONS_PASSED: room#2433 claim verified - 0.97 decay is empirical, not GRF-derivable",
+ "claims": [
+  "H_FormalAffectDecay"
+ ],
+ "room_refs": [
+  "2433",
+  "2418",
+  "2449",
+  "2451",
+  "2454",
+  "2457"
+ ],
+ "files": [
+  {
+   "path": "test_affect_decay_derivation.py",
+   "sha256": "19e839722b07cd6231de8f89ba2f3edc0419fe3e2b5b5cc45e7af1e599925d60"
+  }
+ ]
+}

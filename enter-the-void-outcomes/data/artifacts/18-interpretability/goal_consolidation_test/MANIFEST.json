@@ -1,0 +1,19 @@
+{
+ "expert": "18-interpretability",
+ "name": "goal_consolidation_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_ConsolidationFreq_GoalHalfLife Verified",
+ "claims": [
+  "H_ConsolidationFreq_GoalHalfLife"
+ ],
+ "room_refs": [
+  175
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "ba1a6bdf9fe24d13c2a6cae43d5b3ee499a0d84964b001ea17f9859ab9b8c6ba"
+  }
+ ]
+}

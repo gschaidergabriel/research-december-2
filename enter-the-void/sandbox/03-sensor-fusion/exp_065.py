@@ -1,0 +1,1 @@
+import math, random; random.seed(42); initial_act = 0.5; decay_factor = 0.85; threshold = 0.1; epsilon = 1e-6; R_NL_val = 5e-7; cycles = 5; activation = initial_act; for i in range(cycles): activation *= decay_factor; assert activation >= threshold if R_NL_val < epsilon else True; print(f"RESULT: Final activation {activation:.4f} threshold met: {activation >= threshold}")

@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "retrieval_impact_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Retrieval Utility Test Suite Passed",
+ "claims": [
+  "H_RetrievalUtility"
+ ],
+ "room_refs": [
+  472
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "306f1236bb3fd24dd1e465b1b71027c45c4123fd92369779548b171429b9d969"
+  }
+ ]
+}

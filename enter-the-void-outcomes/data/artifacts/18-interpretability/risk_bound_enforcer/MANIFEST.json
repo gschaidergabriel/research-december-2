@@ -1,0 +1,19 @@
+{
+ "expert": "18-interpretability",
+ "name": "risk_bound_enforcer",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "H_MinimalRiskAlways_Enforcement_Verified",
+ "claims": [
+  "H_MinimalRiskAlways"
+ ],
+ "room_refs": [
+  1023
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "49c2a2509c30f5fc5dbb6062285789b61425bc77e52c0e458b54faa179abe88f"
+  }
+ ]
+}

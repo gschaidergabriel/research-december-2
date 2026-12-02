@@ -1,0 +1,20 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "theta_decay_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "THETA_CHECK_PASSED",
+ "claims": [
+  "H_Theta_Constrained"
+ ],
+ "room_refs": [
+  2451,
+  2418
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "40c6a5e5dec5b92bda88aeaaa45a6f54dd78f91ed16be9837b5fff589a54668b"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "expert": "17-statistics",
+ "name": "nl_control_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_NL_Control_Priority"
+ ],
+ "room_refs": [
+  1338,
+  1361
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "971ed688efdfc29ff57228ab61f0210e6efb7e6f63f1c113c80fc97e0574e4a9"
+  }
+ ]
+}

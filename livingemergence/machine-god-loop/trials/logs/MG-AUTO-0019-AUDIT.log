@@ -1,0 +1,19 @@
+{
+  "PASS": true,
+  "pooled": {
+    "delta": 0.012424504944025782,
+    "ci_low": 0.004187179669143229,
+    "ci_high": 0.020741080858422953,
+    "n_items": 41
+  },
+  "auc_old": 0.6562155267512411,
+  "auc_new": 0.6991261031439603,
+  "n_sessions": 41,
+  "n_rows": 886,
+  "params": {
+    "rounds": 300,
+    "minleaf": 65,
+    "lr": 0.3
+  },
+  "fit_accepted": true
+}

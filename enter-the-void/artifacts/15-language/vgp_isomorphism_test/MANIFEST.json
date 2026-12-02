@@ -1,0 +1,19 @@
+{
+ "expert": "15-language",
+ "name": "vgp_isomorphism_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "VGP_Invariant_Satisfied",
+ "claims": [
+  "H_VGP_Requires_Isomorphism"
+ ],
+ "room_refs": [
+  155
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "de08dd8ae04a7058c6f073c53848a0e6803fe615294e2456ffcf872f23a622b8"
+  }
+ ]
+}

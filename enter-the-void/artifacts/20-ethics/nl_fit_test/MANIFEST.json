@@ -1,0 +1,19 @@
+{
+ "expert": "20-ethics",
+ "name": "nl_fit_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "R_NL_Bounded_Success",
+ "claims": [
+  "H_NL_Fit_Sufficient"
+ ],
+ "room_refs": [
+  1369
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "5d5d0d175382fc2cc41527f88a8775b2940fa584c18f2d660ceca17c3684d9d8"
+  }
+ ]
+}

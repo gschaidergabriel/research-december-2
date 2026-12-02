@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "sf_uncertainty_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_UncertaintyPropagationInExperienceVector_Verified",
+ "claims": [
+  "H_UncertaintyPropagationInExperienceVector"
+ ],
+ "room_refs": [
+  97
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "af63cec1f671c1fab800d74acebc978fac5a20f8e1c25e6fb362c18b25f99fa3"
+  }
+ ]
+}

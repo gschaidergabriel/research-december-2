@@ -1,0 +1,19 @@
+{
+ "expert": "14-development",
+ "name": "body_discovery_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "BODY_DISCOVERY_COMPLETE",
+ "claims": [
+  "H_BodyInitialState"
+ ],
+ "room_refs": [
+  1005
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "2d645b08706c78ef6482e98352c6b6606136048785ed392d124acebcfee5bd0e"
+  }
+ ]
+}

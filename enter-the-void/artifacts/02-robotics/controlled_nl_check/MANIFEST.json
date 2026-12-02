@@ -1,0 +1,19 @@
+{
+ "expert": "02-robotics",
+ "name": "controlled_nl_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "H_ControlledNL_bound_SATISFIED",
+ "claims": [
+  "H_ControlledNL_bound"
+ ],
+ "room_refs": [
+  1241
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "9040759dee28d9803781773be8d26c609c505adcf80240476614e374e1b279e2"
+  }
+ ]
+}

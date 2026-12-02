@@ -1,0 +1,19 @@
+{
+ "expert": "16-psychophysics",
+ "name": "perceptual_decoupling_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_Perceptual_Decoupling_Test_Passed",
+ "claims": [
+  "H_Perceptual_Decoupling"
+ ],
+ "room_refs": [
+  180
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "1ea0deb90b9dd3770d67d2d04c7687ba0b36ca70e286ebc9d1be1f18db92a3c5"
+  }
+ ]
+}

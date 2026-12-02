@@ -1,0 +1,19 @@
+{
+ "expert": "04-physiology",
+ "name": "sensor_reliability_check",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Sensor error is bounded by risk functional scaled by entropy",
+ "claims": [
+  "H_Sensor_Bounding"
+ ],
+ "room_refs": [
+  102
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "47a52fbe9b168b24d20c8e213c91d2d5092ef2dfb3cac06b6436e970f0b627d2"
+  }
+ ]
+}

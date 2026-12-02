@@ -1,0 +1,19 @@
+{
+ "expert": "19-replication",
+ "name": "simple_risk_swap_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_SimpleRiskSwap_SUCCESS",
+ "claims": [
+  "H_SimpleRiskSwap"
+ ],
+ "room_refs": [
+  1032
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "a2b2076467c137bf2d9c029032b093382f1786160421e535bd31e84e0ee3d029"
+  }
+ ]
+}

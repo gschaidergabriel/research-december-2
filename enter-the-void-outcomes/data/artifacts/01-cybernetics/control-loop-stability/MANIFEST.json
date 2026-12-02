@@ -1,0 +1,21 @@
+{
+ "expert": "01-cybernetics",
+ "name": "control-loop-stability",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "CONTROL_LOOP_STABILITY_VERIFIED",
+ "claims": [
+  "H_Compensates_When_Gain_Exceeds_Tau",
+  "I_StabilityThreshold"
+ ],
+ "room_refs": [
+  2431,
+  2453
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "4f4b45dd67ed318097d894778ccae5485d30abc35997101b424cac096a8e73da"
+  }
+ ]
+}

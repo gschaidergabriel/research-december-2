@@ -1,0 +1,19 @@
+{
+ "expert": "05-realtime",
+ "name": "nl_risk_guarantee_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_NL_Risk_Guarantee_TEST_SUCCESS",
+ "claims": [
+  "H_NL_Risk_Guarantee"
+ ],
+ "room_refs": [
+  1239
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "6237668ab589ff9cfbf393388817aa3c917d4b93885e3e5ecb5162854ce84c5c"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "expert": "07-workspace",
+ "name": "grf_core_dynamics_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_GRF_Dominance_Test_Success",
+ "claims": [
+  "H_GRF_Dominance"
+ ],
+ "room_refs": [
+  2172
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3d00f500334f68804ee55e96cb9d10bb5ba07c1fe98776525a535dc5d57a2189"
+  }
+ ]
+}

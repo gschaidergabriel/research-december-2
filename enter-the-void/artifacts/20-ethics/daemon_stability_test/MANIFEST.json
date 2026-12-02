@@ -1,0 +1,20 @@
+{
+ "expert": "20-ethics",
+ "name": "daemon_stability_test",
+ "kind": "code",
+ "run": "python3 main.py",
+ "expect": "Convergent functional state maintained within prescribed residuals",
+ "claims": [
+  "H_ConvergentStability"
+ ],
+ "room_refs": [
+  764,
+  777
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "86631d5e9bc913171f57120c315376280b8ab1b924022c62f54fa4e240041877"
+  }
+ ]
+}

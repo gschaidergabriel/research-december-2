@@ -1,0 +1,19 @@
+{
+ "expert": "04-physiology",
+ "name": "reserve_inference_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS",
+ "claims": [
+  "H_ReserveInference"
+ ],
+ "room_refs": [
+  965
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "fc54ad1fad0f6871f56b5854cc41bc88163614ad71b8f6158603a4e403f7dcfb"
+  }
+ ]
+}

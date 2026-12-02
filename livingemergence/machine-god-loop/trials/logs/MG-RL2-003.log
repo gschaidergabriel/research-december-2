@@ -1,0 +1,11 @@
+judged rows 10393 (train 8878, BLIND test 1515 from 71 sessions); cross-fitted sem: True
+BLIND  new gbm : auc 0.682 p@1 0.670 prec@10 0.517
+BLIND  reference (previous pool-only model): auc 0.683 prec@10 0.530
+BLIND  served model (trained on all rows -> in-sample, info only): auc 0.698
+tau: {'prompt': 0.418, 'pre': 0.413, 'post': 0.45}
+  BLIND prompt: n=676 base useful 0.333 | emits 9.0% -> precision 0.590
+  BLIND pre: n=803 base useful 0.342 | emits 24.7% -> precision 0.490
+  BLIND post: n=36 base useful 0.250 | emits 2.8% -> precision 0.000
+final model trained on ALL rows; tau (inner CV over all rows): {'prompt': 0.423, 'pre': 0.432, 'post': 0.45}
+model v41 saved (boosted stumps, non-blind sessions)
+0.0 {"dev_pooled": {"delta": 0.011136890951276101, "ci_low": 0.0047370456303170915, "ci_high": 0.01786542923433875, "n_items": 862}, "auc_old": 0.6275461220189427, "auc_new": 0.627492345006969, "n_dev": 431, "n_train_docs": 0, "qualifies": true}

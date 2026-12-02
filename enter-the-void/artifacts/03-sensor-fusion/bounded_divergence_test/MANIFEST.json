@@ -1,0 +1,19 @@
+{
+ "expert": "03-sensor-fusion",
+ "name": "bounded_divergence_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "TEST_SUCCESS: Bounded Divergence Satisfied",
+ "claims": [
+  "room#1567"
+ ],
+ "room_refs": [
+  1567
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "8954a4c7f030777bf2d0ee941d101ae4fbf537526eeb39775d226b13e6425797"
+  }
+ ]
+}

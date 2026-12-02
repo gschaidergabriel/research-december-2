@@ -1,0 +1,19 @@
+{
+ "expert": "13-affect",
+ "name": "exploration_under_equiv",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "SUCCESS_EXPLORATION_TRIGGERED",
+ "claims": [
+  "room#188"
+ ],
+ "room_refs": [
+  188
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "a13c7bf8748511b34f315561266f8cffdb5305558cf89348b059d4d092153a09"
+  }
+ ]
+}

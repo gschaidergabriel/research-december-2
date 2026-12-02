@@ -1,0 +1,20 @@
+{
+ "expert": "15-language",
+ "name": "attn_hyperposition_reset",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "SUCCESS: H_AttnVolatilityResetsZ and I_ResidualGate verified",
+ "claims": [
+  "H_AttnVolatilityResetsZ",
+  "I_ResidualGate"
+ ],
+ "room_refs": [
+  "2507"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "6e1f703490f40cde9ecfcc61709096cf0b342d412d3ab55f2cee3acb24174def"
+  }
+ ]
+}

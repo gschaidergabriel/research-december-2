@@ -1,0 +1,19 @@
+{
+ "expert": "18-interpretability",
+ "name": "ftg_affect_test",
+ "kind": "tests",
+ "run": "python3 main.py",
+ "expect": "H_FTG_AffectControl_VALIDATED",
+ "claims": [
+  "room#1302"
+ ],
+ "room_refs": [
+  1302
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "3ea811d90a49dffdc041d9c93c3597574522adde3c541b6f6d6851708d238c6f"
+  }
+ ]
+}

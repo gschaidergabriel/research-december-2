@@ -1,0 +1,23 @@
+{
+ "expert": "13-affect",
+ "name": "arousal_gated_episode_boundary",
+ "kind": "simulation",
+ "run": "python3 main.py",
+ "expect": "SIMULATION_SUCCESS: Arousal-gated episode boundary detection verified",
+ "claims": [
+  "H_ArousalModulatesBoundaryThreshold",
+  "I_ThresholdMonotonic"
+ ],
+ "room_refs": [
+  "2494",
+  "2496",
+  "2501",
+  "2505"
+ ],
+ "files": [
+  {
+   "path": "main.py",
+   "sha256": "af28b06108f0679507ce39ef7cf94eb83c56d7d920993406ecc323e30079e7fc"
+  }
+ ]
+}
