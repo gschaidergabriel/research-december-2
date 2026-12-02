@@ -24,6 +24,8 @@ Ordner sind daher teils luckenhaft (Teilbaeume), nicht vollstaendige Repos.
 - `machine-god-source/` – entityos-mgd Quellstand.
 - `livingemergence/` – machine-god-loop, machine-god-desktop, api-omni-brain, Assets vom VPS.
 
+**Durch die `.gitignore` der Originalprojekte ausgeschlossen (226 Dateien, liegen auf dem Stick):** `livingemergence/assets/` (204 Dateien, VPS-Kopien), `enter-the-void/inputs/` (3 Eingabetexte), `*/generated/` (Zertifikate/Schluessel), pytest-Caches.
+
 **Bewusst NICHT hochgeladen:** private Schluessel/Zertifikate (`*.pem`), `crush.db`, `.deb`-Pakete, `node_modules`, Dateien >5 MB (u.a. `rootfs.raw` 1 GB, bun, obscura, grok2api, vmlinuz, initrd, `analytics/events.jsonl`), das Git-Bundle `entityos-mgd-latest.bundle`. Alle liegen weiter auf dem Stick `BACKUP1`.
 Secret-Scan: keine echten Schluessel; Treffer waren Test-Attrappen (z. B. `sk-abcdef...`).
 
