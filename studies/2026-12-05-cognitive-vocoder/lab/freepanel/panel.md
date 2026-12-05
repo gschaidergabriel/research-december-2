@@ -30,3 +30,26 @@ Linux x86-64, Python ≥ 3.11, curl, tar, libseccomp.so.2, ausgehendes Netz für
     ./repro.py review
 
 Einzelne Rollen sind über optionale Namen auswählbar, etwa ./repro.py run DSP. Jeder Lauf schreibt Prompt, Zeit und Prozessausgaben lokal unter runs oder runs-review. Runde 2 verwendet eine kürzere Eingabe ohne Quellen-URLs und für Qwen3 einen Chat-Prefill mit geschlossenem Think-Tag. Die Prozessausgaben gehören zum lokalen Arbeitsprotokoll.
+
+## A/B-Falsifikationskontrolle
+
+Jeder Checkpoint erhielt seinen engen Prüfkontrast in beiden Reihenfolgen. Solloptionen und die strikte A/B-Auswertungsregel wurden vorab festgeschrieben. Das Decoding war frei.
+
+Alle 20 Prozesse liefen mit Socket-Sperre. 15/20 Antworten waren formatkonform, 10/20 waren richtig, 2/10 Rollen lösten beide Reihenfolgen korrekt (Hörtest, ClayCode). In 4/10 Paaren lauteten beide Antworten A.
+
+| Rolle | Erwartet | Antwort | Beide richtig |
+|---|---|---|---|
+| DSP | A / B | A / A | nein |
+| Akustik | B / A | ungültig / A | nein |
+| Rust | A / B | A / A | nein |
+| Hörtest | B / A | B / A | ja |
+| Korpus | A / B | A / A | nein |
+| Dialog | B / A | A / A | nein |
+| ClayCode | A / B | A / B | ja |
+| GWT | B / A | ungültig / ungültig | nein |
+| smallH | A / B | ungültig / ungültig | nein |
+| Replikation | B / A | B / B | nein |
+
+Zufallsreferenz bei gleichverteilten, unabhängigen Antworten sind 50 % pro Einzelentscheidung und 25 % für beide richtigen Antworten. Die tatsächlichen Paare stammen vom selben Modell. Die Solloptionen prüfen jeweils die geforderte Messgröße oder Bedingung. Die Gegenvorschläge prüfen etwas anderes oder entfernen den Prüffall. Daher prüft dieser enge Kontrast minimale Sachzuordnung, Formatbefolgung und Reihenfolgeeffekte. Die unabhängige Bewertung der freien Antworten bleibt bestehen.
+
+Reproduktion nach dem Fetch mit ./contrast.py. Das Protokoll steht in ab-protocol.json. ab-results.json enthält die bereinigten Einzelbefunde, Zeiten und Prompt-Hashes.

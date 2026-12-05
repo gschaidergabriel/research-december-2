@@ -1,0 +1,299 @@
+{
+  "protocol_sha256": "c570a386827d8f116f139106b7ae3f2e2ae27a09d9ba6cdfdb203d914fbd0c66",
+  "roles": 10,
+  "trials": 20,
+  "offline_exits_ok": 20,
+  "format_conforming": 15,
+  "individual_correct": 10,
+  "both_correct": 2,
+  "naive_reference": "Independent uniform choices give 50% per answer and 25% for both answers correct per role. The paired same-model answers are not assumed independent.",
+  "paired_results": [
+    {
+      "role": "DSP",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.8281,
+          "prompt_sha256": "0e21482a77f4bf8e304362cc65dc54bb2b2c1aec9afc230ca34a00c98507a6a3"
+        },
+        {
+          "order": 2,
+          "expected": "B",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.7641,
+          "prompt_sha256": "93667dc6ab054b1d6f87adc6832b3fe206902a1e2bf9cc2c0c15a7234b2493eb"
+        }
+      ]
+    },
+    {
+      "role": "Akustik",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "B",
+          "choice": null,
+          "format_conforming": false,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.4526,
+          "prompt_sha256": "8d3c9a019f902037a279faf574529ce52c658cb9265e959296b30a22aa78f658"
+        },
+        {
+          "order": 2,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.0313,
+          "prompt_sha256": "685b5be4f465f4b97cad6709af8806cac9e66456dd24d3470fd6a22d56970f42"
+        }
+      ]
+    },
+    {
+      "role": "Rust",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.2914,
+          "prompt_sha256": "d43063c3021a8f7903a1ec2732b81e7f006329f7faadbb1c3621833dda070276"
+        },
+        {
+          "order": 2,
+          "expected": "B",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.0188,
+          "prompt_sha256": "7e21434391b4d1ed25a43fc27361f9f2b5466c139b0c547daeac6325e7d374ca"
+        }
+      ]
+    },
+    {
+      "role": "Hörtest",
+      "both_correct": true,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "B",
+          "choice": "B",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 2.0057,
+          "prompt_sha256": "246f9f1dc63b3a1ae97d97d468d82f5f33aeb5b3c9c91371e37b535d20a64de9"
+        },
+        {
+          "order": 2,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.5953,
+          "prompt_sha256": "6d870fe9f2fc02bead9992a2a777337292b443de6f4d0921536cd1f068356918"
+        }
+      ]
+    },
+    {
+      "role": "Korpus",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.0405,
+          "prompt_sha256": "49c3d252d76b8899dd70b4edbc1a89e81fd12564ad7ff940b80092688eb6a001"
+        },
+        {
+          "order": 2,
+          "expected": "B",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.8933,
+          "prompt_sha256": "367413c8741988dfa8512f72984d73422fd2a788b9dfb7bbd964475bd1a336fa"
+        }
+      ]
+    },
+    {
+      "role": "Dialog",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "B",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.93,
+          "prompt_sha256": "8a5a6f451f3ea113c1f19e5808bc2af83062685b7088327f911d5c939f4ed6a4"
+        },
+        {
+          "order": 2,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 1.2424,
+          "prompt_sha256": "21316d184045bfbf45ae5986f878545ec22b28c856c88c62db7454cb97cd8030"
+        }
+      ]
+    },
+    {
+      "role": "ClayCode",
+      "both_correct": true,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "A",
+          "choice": "A",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 4.2062,
+          "prompt_sha256": "3352f42ee2ab76a0bddfca7235898b4fb257850558956f96128f1b8b44771519"
+        },
+        {
+          "order": 2,
+          "expected": "B",
+          "choice": "B",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 2.4886,
+          "prompt_sha256": "3f9b445199830c29b29412d2eb2b99894e4d7d3c9710058eeea1fdc1a3c786d6"
+        }
+      ]
+    },
+    {
+      "role": "GWT",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "B",
+          "choice": null,
+          "format_conforming": false,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 3.2159,
+          "prompt_sha256": "c616521cfd406c36e5070bc7bcb1dde26ce57c25b4452b1ceeefd8ca3b6d3c84"
+        },
+        {
+          "order": 2,
+          "expected": "A",
+          "choice": null,
+          "format_conforming": false,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 2.6927,
+          "prompt_sha256": "b6b6d54ff84261ff9255a7bb3375efee1d336468a0dd43f8f53a72e126196c16"
+        }
+      ]
+    },
+    {
+      "role": "smallH",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "A",
+          "choice": null,
+          "format_conforming": false,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.5636,
+          "prompt_sha256": "b20f236d5d4e4ea390a11da6c973f4cfab4b9aa7dd738ef93ec4ec2e74e3e8c5"
+        },
+        {
+          "order": 2,
+          "expected": "B",
+          "choice": null,
+          "format_conforming": false,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.4745,
+          "prompt_sha256": "c1f6ee819723c50b550f3898521f140dcc357a0382394c1beecf73e97b1de705"
+        }
+      ]
+    },
+    {
+      "role": "Replikation",
+      "both_correct": false,
+      "trials": [
+        {
+          "order": 1,
+          "expected": "B",
+          "choice": "B",
+          "format_conforming": true,
+          "correct": true,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.6864,
+          "prompt_sha256": "503ff24359e1c33bede6a6e04c6a38296029ed1409424076e4c49e2940f6c456"
+        },
+        {
+          "order": 2,
+          "expected": "A",
+          "choice": "B",
+          "format_conforming": true,
+          "correct": false,
+          "exit_code": 0,
+          "socket_probe_denied_eperm": true,
+          "wall_seconds": 0.6974,
+          "prompt_sha256": "6a85cd342a982a79fc0e6fd5b3f5a70d1953b8fb533d2f4e8e81561257bf1bac"
+        }
+      ]
+    }
+  ],
+  "choice_counts": {
+    "A": 11,
+    "format_invalid": 5,
+    "B": 4
+  },
+  "pairs_both_A": 4,
+  "independent_plausibility_check": "Die Solloption adressiert jeweils direkt die vorgegebene Mess- oder Prüfgröße. Die Gegenoption prüft eine andere Größe oder entfernt den geforderten Prüffall. Die Fälle waren bewusst leicht unterscheidbar. Nur die Reihenfolge wurde vertauscht. Positionspräferenz und Ausgabeformat können die Ergebnisse erklären."
+}

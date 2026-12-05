@@ -1,0 +1,84 @@
+{
+  "manifest_sha256": "5ee81af2780decb7927687ac42339a4af504405d544079320e26eb24d1c71ae6",
+  "partitions": {
+    "train": {
+      "clips": 216,
+      "seconds": 708.59,
+      "split_sha256": "3177e134b2dd31f61d4f7279108ce9b77a47eb2aba1fdfce3d7ccb67144367ef"
+    },
+    "dev": {
+      "clips": 36,
+      "seconds": 104.82,
+      "split_sha256": "61d3c20393d0337389f772c0f45a2b6d285356fe653f7616c353d1a6f8b8e0a4"
+    },
+    "test": {
+      "clips": 48,
+      "seconds": 171.11,
+      "split_sha256": "3c23ee835f683b1f3cbad6f274e0a538a4724a8127e27c660747ad0a3c507beb"
+    }
+  },
+  "unique_normalized_texts": 300,
+  "seeds": {
+    "1357911": {
+      "best_dev_loss": 0.676449297785828,
+      "best_step": 38500,
+      "model_sha256": "00ef4e7217792051430dad2dc961ef6b49fe4a2f1a8117a3c6de1f2488c2d5af",
+      "pooled_db": [
+        6.394650845817004,
+        3.629341724587072,
+        7.5216107809781745,
+        5.033609452406225
+      ],
+      "mean_sentence_gain_db": 2.446872916666667,
+      "median_sentence_gain_db": 2.4703,
+      "improved_sentences": 48,
+      "mean_gain_ci95_sentence_bootstrap": [
+        2.362514583333333,
+        2.5303145833333334
+      ]
+    },
+    "2468021": {
+      "best_dev_loss": 0.668203261582104,
+      "best_step": 39500,
+      "model_sha256": "54af7930f67870a7af93436fa39af1753ceefeaf51eb4a4e48bd2f7397566e91",
+      "pooled_db": [
+        6.394650845817004,
+        3.6213831442708098,
+        7.5216107809781745,
+        5.039847165757533
+      ],
+      "mean_sentence_gain_db": 2.4402833333333334,
+      "median_sentence_gain_db": 2.4644,
+      "improved_sentences": 48,
+      "mean_gain_ci95_sentence_bootstrap": [
+        2.35394375,
+        2.524775
+      ]
+    },
+    "3579137": {
+      "best_dev_loss": 0.671109516511607,
+      "best_step": 39500,
+      "model_sha256": "c5d866091fb41bd20205c011e3599b6007172f3c82436e6f656b47d85c759975",
+      "pooled_db": [
+        6.394650845817004,
+        3.6297855148387135,
+        7.5216107809781745,
+        5.0333607671054486
+      ],
+      "mean_sentence_gain_db": 2.448941666666667,
+      "median_sentence_gain_db": 2.46685,
+      "improved_sentences": 48,
+      "mean_gain_ci95_sentence_bootstrap": [
+        2.366670833333333,
+        2.5296020833333333
+      ]
+    }
+  },
+  "selected_seed": 2468021,
+  "timings": {
+    "seconds_p50": 0.30943491,
+    "seconds_p95": 0.33440836,
+    "rtf_p50": 0.0018084,
+    "rtf_p95": 0.00195435
+  }
+}

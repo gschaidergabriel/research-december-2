@@ -1,0 +1,2 @@
+frames train 70859 dev 10482 test 0; analysis_sec 1.917
+steps 40000 best_step 38500 validation_ln_power_mse 0.676449 train_sec 3.746

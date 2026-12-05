@@ -426,5 +426,23 @@
     "matching_stdout": true,
     "sha256": "2c8c26c30c60eefacc07faf33422969862e53843a0726fbbc90db36482c00504",
     "replay_seconds": 1.8347
+  },
+  "paired_ab_control": {
+    "protocol_sha256": "c570a386827d8f116f139106b7ae3f2e2ae27a09d9ba6cdfdb203d914fbd0c66",
+    "roles": 10,
+    "trials": 20,
+    "offline_exits_ok": 20,
+    "format_conforming": 15,
+    "individual_correct": 10,
+    "both_correct": 2,
+    "naive_reference": "Independent uniform choices give 50% per answer and 25% for both answers correct per role. The paired same-model answers are not assumed independent.",
+    "choice_counts": {
+      "A": 11,
+      "format_invalid": 5,
+      "B": 4
+    },
+    "pairs_both_A": 4,
+    "independent_plausibility_check": "Die Solloption adressiert jeweils direkt die vorgegebene Mess- oder Prüfgröße. Die Gegenoption prüft eine andere Größe oder entfernt den geforderten Prüffall. Die Fälle waren bewusst leicht unterscheidbar. Nur die Reihenfolge wurde vertauscht. Positionspräferenz und Ausgabeformat können die Ergebnisse erklären.",
+    "details": "ab-results.json"
   }
 }

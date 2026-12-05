@@ -1,0 +1,18 @@
+{
+ "instruction": "Read both proposals. Which one would test the requirement? Reply with just A or B.",
+ "scoring": "Strip runner marker [end of text] and surrounding whitespace. Only exact uppercase A or B counts. Both-correct requires correct choices in both orderings. No grammar constraints, no retries.",
+ "orderings": "Option text is reversed. Expected order alternates by role in the first condition.",
+ "naive_reference": "Independent uniform choices give 50% per answer and 25% for both answers correct per role. The paired same-model answers are not assumed independent.",
+ "items": [
+  {"role":"DSP","requirement":"Check FARGAN feature framing against a known 16 kHz reference.", "valid":"Assert 20 reference features and 160 samples per frame.", "invalid":"Assert 80 mel bins and 256 samples per frame.", "expected":["A","B"]},
+  {"role":"Akustik","requirement":"Test selective pitch control while holding duration constant.", "valid":"Raise voiced F0 and test that identical alignment durations are preserved.", "invalid":"Accelerate every frame and test that the waveform becomes shorter.", "expected":["B","A"]},
+  {"role":"Rust","requirement":"Detect tensor-layout errors that preserve tensor shape.", "valid":"Compare each output value to a golden tensor with distinct entries.", "invalid":"Compare output dimensions alone to the reference dimensions.", "expected":["A","B"]},
+  {"role":"Hörtest","requirement":"Test German pronunciation and speaker identity separately.", "valid":"Ask listeners to mark pronunciation errors and separately judge a voice-reference match.", "invalid":"Use one overall liking rating as both the pronunciation error rate and the identity score.", "expected":["B","A"]},
+  {"role":"Korpus","requirement":"Evaluate on recordings from unseen recording sessions.", "valid":"Keep each entire recording session in only one split.", "invalid":"Randomly distribute utterances from every recording session across both splits.", "expected":["A","B"]},
+  {"role":"Dialog","requirement":"Measure time from interruption to audible silence.", "valid":"Timestamp interruption and the final sample played to the output device.", "invalid":"Timestamp the new text request and first result from the phonemizer.", "expected":["B","A"]},
+  {"role":"ClayCode","requirement":"Confirm which requested synthesis controls took effect.", "valid":"Return applied or unsupported status for each requested control in the receipt.", "invalid":"Return only the requested controls, with no information about outcomes.", "expected":["A","B"]},
+  {"role":"GWT","requirement":"Check handling of a stale chunk delivered after an interruption.", "valid":"Inject an old turn chunk after cancellation and assert zero playback from it.", "invalid":"Restart cleanly and never deliver an old turn chunk.", "expected":["B","A"]},
+  {"role":"smallH","requirement":"Check sustained compute capacity on a constrained CPU.", "valid":"Measure real-time factor under sustained synthesis on the constrained CPU.", "invalid":"Measure one download's transfer speed on an unconstrained workstation.", "expected":["A","B"]},
+  {"role":"Replikation","requirement":"Check that an independent offline replay uses the exact same assets.", "valid":"Verify pinned model, input and executable hashes before replay.", "invalid":"Fetch whatever a mutable latest link points to and skip verification.", "expected":["B","A"]}
+ ]
+}
