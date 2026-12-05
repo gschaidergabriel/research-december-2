@@ -1,0 +1,6 @@
+[package]
+name = "causal-vocoder-probe"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]

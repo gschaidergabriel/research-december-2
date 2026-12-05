@@ -1,0 +1,6 @@
+sample_rate=16000 train_samples=64000 heldout_samples=32000 epochs=180 train_seconds=0.586254
+architecture=fixed_tanh_8x8_causal_features_plus_8_trainable_weights_and_bias
+train_baseline_mse=0.005038927 train_model_mse=0.000030529 heldout_baseline_mse=0.005030464 heldout_model_mse=0.000030854
+chunk_size=127 offline_chunk_max_abs=0.000000000 causal_prefix_test=pass checkpoint_roundtrip=exact
+int8_parameter_scale=0.001301342 quantized_params=[127, -69, 65, 50, -28, 73, 38, -57, 9] heldout_int8storage_mse=0.000031149 float_vs_dequantized_max_abs=0.001015276
+benchmark_samples=3200000 benchmark_compute_seconds=0.210289 audio_seconds=200.000 rtf=0.001051 checksum=34399.707031 total_seconds=0.818397
