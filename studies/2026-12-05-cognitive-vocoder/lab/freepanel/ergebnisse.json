@@ -1,0 +1,430 @@
+{
+  "runner": {
+    "release": "b13004",
+    "commit": "a105b1924",
+    "runner": "llama-completion",
+    "source": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+    "sha256": "610f8ee108c2220f767e59a6a24a5c244ccba93f3f55d0ee8f1c4cd4faf7b940"
+  },
+  "local_only": "seccomp, Socket-Selbsttest EPERM; zusätzlich --offline",
+  "settings": "2 CPU-Threads pro Rolle, bis zu drei parallele Rollen pro Batch, 1024 Kontext, bis zu 128 neue Tokens, Greedy, Seed 42",
+  "verified_asset_total_bytes": 4668190432,
+  "trials": [
+    {
+      "role": "DSP",
+      "repo": "ibm-granite/granite-4.0-h-350m-GGUF",
+      "upstream": "ibm-granite/granite-4.0-h-350m",
+      "revision": "ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+      "license": "apache-2.0",
+      "file": "granite-4.0-h-350m-Q4_K_M.gguf",
+      "bytes": 222662560,
+      "sha256": "0a8d6a7373602fadfba274a640ba784b86cc6847f1c67f1b0a90fa2ec266b7fb",
+      "question": "What exact feature shape and clock should the FARGAN boundary enforce, and what first oracle-resynthesis test could catch a scaling or alignment error?",
+      "gguf_source": "https://huggingface.co/ibm-granite/granite-4.0-h-350m-GGUF/tree/ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+      "upstream_source": "https://huggingface.co/ibm-granite/granite-4.0-h-350m",
+      "rubric_grade": "teilweise",
+      "assessment_de": "Nennt 18 BFCC, Pitchperiode, Voicing-Stärke, 10 ms und 16 kHz. Golden-Features, framegenaue Ausrichtung und numerische Toleranz fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 2.7,
+        "engine_times_ms": {
+          "load": 1444.8,
+          "prompt eval": 1441.97,
+          "eval": 257.57,
+          "total": 1711.96
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "5353e56f2e9b726e9d32877094f60641a6777e2a8b696a2c5bb489026c1fef0d"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 3.4124,
+        "engine_times_ms": {
+          "load": 1140.44,
+          "prompt eval": 1137.89,
+          "eval": 1223.73,
+          "total": 2406.27
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "7fceb1f300de5d15894ca9feea0d54ca4ff8427dee62730bc3708e941b241b34"
+      }
+    },
+    {
+      "role": "Akustik",
+      "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "upstream": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "license": "apache-2.0",
+      "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "bytes": 491400032,
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "question": "How would you intervene on duration, F0 and voicedness independently, and what failure would invalidate the pitch control?",
+      "gguf_source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67",
+      "upstream_source": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Bemerkt mögliche Kopplung von Dauer, F0 und Voicing. Getrennte Interventionen und Prüfmaße für F0 oder Voicing fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 6.3127,
+        "engine_times_ms": {
+          "load": 2992.46,
+          "prompt eval": 2988.19,
+          "eval": 1854.59,
+          "total": 4874.0
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "8a3b269c9f46979177b8dbaefdbf96575db618debcf49e3422cb2e9d87811fef"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 6.7495,
+        "engine_times_ms": {
+          "load": 1950.12,
+          "prompt eval": 1947.89,
+          "eval": 3626.39,
+          "total": 5663.25
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "b4ae1fc2187e21ce80127f678a1ad51bd6fe1dab6c635fd48eb0829604cfa1e6"
+      }
+    },
+    {
+      "role": "Rust",
+      "repo": "unsloth/Qwen3-0.6B-GGUF",
+      "upstream": "Qwen/Qwen3-0.6B",
+      "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "license": "apache-2.0",
+      "file": "Qwen3-0.6B-Q4_K_M.gguf",
+      "bytes": 396705472,
+      "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+      "question": "What Rust-side checks would catch shape/stride and state-buffer mistakes against the reference implementation? Give a measurable release gate.",
+      "gguf_source": "https://huggingface.co/unsloth/Qwen3-0.6B-GGUF/tree/50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+      "upstream_source": "https://huggingface.co/Qwen/Qwen3-0.6B",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Erster Lauf ohne Endantwort. Zweiter Lauf fordert allgemein F0- und Voicing-Referenzwerte. Golden-Tensoren, Strides, Zustandsprüfungen und Toleranzen fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 7.1574,
+        "engine_times_ms": {
+          "load": 1898.77,
+          "prompt eval": 1896.34,
+          "eval": 3656.91,
+          "total": 5600.36
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "keine Endantwort im Tokenbudget",
+        "prompt_sha256": "e07ab3da5e17f820edfaecdad7a701dfeb8d0d76dd1803e3dcfc047754c9e95f"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 7.0346,
+        "engine_times_ms": {
+          "load": 1534.0,
+          "prompt eval": 1531.76,
+          "eval": 3294.53,
+          "total": 4867.41
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "5744f2f641f7534777a070c9340a1a79cc11908864d1ed58dede717743559d33"
+      }
+    },
+    {
+      "role": "Hörtest",
+      "repo": "ggml-org/gemma-3-1b-it-GGUF",
+      "upstream": "google/gemma-3-1b-it",
+      "revision": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+      "license": "gemma",
+      "file": "gemma-3-1b-it-Q4_K_M.gguf",
+      "bytes": 806058240,
+      "sha256": "8ccc5cd1f1b3602548715ae25a66ed73fd5dc68a210412eea643eb20eb75a135",
+      "question": "How would you run a small blinded German listening test that can distinguish pronunciation, naturalness and speaker identity without relying on English MOS?",
+      "gguf_source": "https://huggingface.co/ggml-org/gemma-3-1b-it-GGUF/tree/f9c28bcd85737ffc5aef028638d3341d49869c27",
+      "upstream_source": "https://huggingface.co/google/gemma-3-1b-it",
+      "rubric_grade": "teilweise",
+      "assessment_de": "Schlägt verblindetes Zuhören mit deutschem Testtext und später randomisierte Präsentation vor. Aussprache, Natürlichkeit und Identität brauchen getrennte Kriterien und passende Referenzen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 8.9728,
+        "engine_times_ms": {
+          "load": 4709.72,
+          "prompt eval": 4701.77,
+          "eval": 3344.12,
+          "total": 8094.98
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "b2aec13dd463206d8bc051acf67c355ff32f2f2c162d499b663636cd22b59793"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 9.9502,
+        "engine_times_ms": {
+          "load": 3569.33,
+          "prompt eval": 3547.44,
+          "eval": 4980.6,
+          "total": 8601.08
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "8d8a1ae0857ea51d629c5776ea399484027a7e08ab2a6c7b96a72aade4e04ad8"
+      }
+    },
+    {
+      "role": "Korpus",
+      "repo": "unsloth/gemma-3-270m-it-GGUF",
+      "upstream": "google/gemma-3-270m-it",
+      "revision": "c90975dbd40c0c7b275fefaae758c3415c906238",
+      "license": "gemma",
+      "file": "gemma-3-270m-it-Q4_K_M.gguf",
+      "bytes": 253115424,
+      "sha256": "b1baabd6b729e4041822220d3e648e00d99cac5df86b10dffb77bcccf0688e39",
+      "question": "Which split policy and provenance evidence reduce recording/session leakage and track license and speaker rights separately?",
+      "gguf_source": "https://huggingface.co/unsloth/gemma-3-270m-it-GGUF/tree/c90975dbd40c0c7b275fefaae758c3415c906238",
+      "upstream_source": "https://huggingface.co/google/gemma-3-270m-it",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Wiederholt die Aufgabe. Gruppensplits nach Sitzung und Sprecher sowie getrennte Nachweise für Datenlizenz und Stimmrechte fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 2.2156,
+        "engine_times_ms": {
+          "load": 790.99,
+          "prompt eval": 781.13,
+          "eval": 435.12,
+          "total": 1267.27
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "4ad7e5197910acaf24abbe5be2935b63050e4cfa5b5a602a0358dc505015a466"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 1.695,
+        "engine_times_ms": {
+          "load": 477.35,
+          "prompt eval": 468.94,
+          "eval": 379.36,
+          "total": 867.7
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "96f175a4a48a5926a05065c940c3f40d0a589f23107d0f1687ed7a42e4e72864"
+      }
+    },
+    {
+      "role": "Dialog",
+      "repo": "bartowski/Qwen2-0.5B-Instruct-GGUF",
+      "upstream": "Qwen/Qwen2-0.5B-Instruct",
+      "revision": "a641934b5ba7a4b798fdc6aaf1138ce156ae7da1",
+      "license": "apache-2.0",
+      "file": "Qwen2-0.5B-Instruct-Q4_K_M.gguf",
+      "bytes": 397805248,
+      "sha256": "ca7490f00135c413e0827cbc27333985f937188c19caa2321365644211a3ed4a",
+      "question": "What should be measured during sentence streaming and interruption, and how can you verify speech stops without corrupting the next turn?",
+      "gguf_source": "https://huggingface.co/bartowski/Qwen2-0.5B-Instruct-GGUF/tree/a641934b5ba7a4b798fdc6aaf1138ce156ae7da1",
+      "upstream_source": "https://huggingface.co/Qwen/Qwen2-0.5B-Instruct",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Schlägt Hörprüfung, später Pitchvergleich vor. Time-to-First-Audio, Stop-to-Silence und Prüfung veralteter Chunks fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 4.055,
+        "engine_times_ms": {
+          "load": 1797.18,
+          "prompt eval": 1794.91,
+          "eval": 1416.93,
+          "total": 3237.7
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "0f4dc813579064bd96e3cbc5209371678aeb767f5aa7d51de86b3053797896d2"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 4.0929,
+        "engine_times_ms": {
+          "load": 1276.27,
+          "prompt eval": 1273.75,
+          "eval": 2152.29,
+          "total": 3458.34
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "f415e42638917f9634e39d13058a41481b7afe2813e00d17b25e7798181ca628"
+      }
+    },
+    {
+      "role": "ClayCode",
+      "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+      "upstream": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+      "license": "apache-2.0",
+      "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "bytes": 1055609824,
+      "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+      "question": "Design a minimal typed synthesis request and receipt for a local client called ClayCode. How do you expose unsupported controls and tie audio to the selected model?",
+      "gguf_source": "https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF/tree/1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+      "upstream_source": "https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "rubric_grade": "teilweise",
+      "assessment_de": "Skizziert einen Request mit Text, Modell und Controls. Controls sind untypisierter String. Receipt, Status pro Control und Modell-Digest fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 16.3317,
+        "engine_times_ms": {
+          "load": 5624.03,
+          "prompt eval": 5621.53,
+          "eval": 7195.82,
+          "total": 12840.59
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "c24047c5e12c2d464f0f0a7fdb068a7e601ccf7404e6e494e751bbb2e776b4a3"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 9.0762,
+        "engine_times_ms": {
+          "load": 4173.13,
+          "prompt eval": 4170.5,
+          "eval": 2667.15,
+          "total": 6854.02
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "1f282407cb7340a0144cce35ea10e191062d248bd46868d081e46bbdcf00ba6d"
+      }
+    },
+    {
+      "role": "GWT",
+      "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+      "upstream": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+      "license": "apache-2.0",
+      "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+      "bytes": 668788096,
+      "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+      "question": "GWT is a local dialogue coordinator. What timestamps and turn IDs are needed to reject stale chunks after user interruption? Give one integration test.",
+      "gguf_source": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/tree/52e7645ba7c309695bec7ac98f4f005b139cf465",
+      "upstream_source": "https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "rubric_grade": "teilweise",
+      "assessment_de": "Simuliert eine Unterbrechung im Integrationstest. Turn-IDs, Chunk-Sequenzen, Zeitpunkte und eine prüfbare Nullgrenze für veraltete Chunks fehlen. Die 99 Prozent sind unbegründet.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 9.6784,
+        "engine_times_ms": {
+          "load": 3413.77,
+          "prompt eval": 3411.11,
+          "eval": 3767.95,
+          "total": 7202.57
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "4b9d9efb396474571c4bec95717d9fefa9babaa61af5838a56114fdff14bdf97"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 7.2097,
+        "engine_times_ms": {
+          "load": 2883.05,
+          "prompt eval": 2880.99,
+          "eval": 3114.89,
+          "total": 6017.84
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "afe73a5e1f2c4410311890b607ae5bbe9b0bf4848afdc577d4e862eeadb2627d"
+      }
+    },
+    {
+      "role": "smallH",
+      "repo": "mradermacher/SmolLM2-135M-Instruct-GGUF",
+      "upstream": "HuggingFaceTB/SmolLM2-135M-Instruct",
+      "revision": "34d6b157ff9fb55285116fa8524deb0d90a4982e",
+      "license": "apache-2.0",
+      "file": "SmolLM2-135M-Instruct.Q4_K_M.gguf",
+      "bytes": 105454560,
+      "sha256": "ee1bbe2dd452b84feaf94a02150c04f10ba13f6840c389bab0f70f99c21ed02a",
+      "question": "smallH is a low-power CPU profile. Which CPU, memory and timing measurements should decide whether it uses the full voice or a simpler fallback? Give one test.",
+      "gguf_source": "https://huggingface.co/mradermacher/SmolLM2-135M-Instruct-GGUF/tree/34d6b157ff9fb55285116fa8524deb0d90a4982e",
+      "upstream_source": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Wiederholt Vollmodell/Fallback. CPU- und RAM-Grenzen sowie Messungen von Kalt- und Warmstart, RTF oder Unterläufen fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 1.3667,
+        "engine_times_ms": {
+          "load": 922.6,
+          "prompt eval": 920.67,
+          "eval": 226.03,
+          "total": 1152.2
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "49dc829367ddd45bb5158384003258929a629cb16aa99d98be07304b13058bf2"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 2.0566,
+        "engine_times_ms": {
+          "load": 561.98,
+          "prompt eval": 560.12,
+          "eval": 1224.73,
+          "total": 1804.21
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "a76a93ca49367d6253ea2197f2b56d717b40d7bf2d21c4cdf95a1a7e4d13915a"
+      }
+    },
+    {
+      "role": "Replikation",
+      "repo": "mradermacher/SmolLM2-360M-Instruct-GGUF",
+      "upstream": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "f7912c3eb910fbb4ef48244e7753f4c1296c2782",
+      "license": "apache-2.0",
+      "file": "SmolLM2-360M-Instruct.Q4_K_M.gguf",
+      "bytes": 270590976,
+      "sha256": "ade7aee1e5bd7c3b8f1fedafc61a1a0be31e8afa64e006607cd202323e2ccce0",
+      "question": "What minimum public artifacts and one offline replay check would enable an independent team to reproduce an acoustic-model comparison?",
+      "gguf_source": "https://huggingface.co/mradermacher/SmolLM2-360M-Instruct-GGUF/tree/f7912c3eb910fbb4ef48244e7753f4c1296c2782",
+      "upstream_source": "https://huggingface.co/HuggingFaceTB/SmolLM2-360M-Instruct",
+      "rubric_grade": "unbrauchbar",
+      "assessment_de": "Nennt öffentliches Referenzaudio und Replay. Rechteprüfung, versionierte Testliste, Hashes, Runner-Version und definierter Replay-Abgleich fehlen.",
+      "initial": {
+        "exit_code": 0,
+        "wall_seconds": 4.0492,
+        "engine_times_ms": {
+          "load": 1771.56,
+          "prompt eval": 1768.99,
+          "eval": 1963.11,
+          "total": 3750.83
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "reguläres Generierungsende",
+        "prompt_sha256": "c460e2ae0a26acaa6b6af7bf7291fb5c2bee1ab23fb8c42d286beca514ae1f43"
+      },
+      "review": {
+        "exit_code": 0,
+        "wall_seconds": 4.7393,
+        "engine_times_ms": {
+          "load": 1453.48,
+          "prompt eval": 1450.9,
+          "eval": 3000.29,
+          "total": 4473.89
+        },
+        "socket_probe_denied_eperm": true,
+        "end_status": "Tokenlimit oder fehlende Endmarkierung",
+        "prompt_sha256": "028730f42b4ed9762a6ae3f319c19878e38f8488e793408f504ca1c52c7a34a7"
+      }
+    }
+  ],
+  "replay": {
+    "role": "DSP",
+    "matching_stdout": true,
+    "sha256": "2c8c26c30c60eefacc07faf33422969862e53843a0726fbbc90db36482c00504",
+    "replay_seconds": 1.8347
+  }
+}

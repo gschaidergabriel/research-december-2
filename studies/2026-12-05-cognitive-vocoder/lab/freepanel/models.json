@@ -1,0 +1,112 @@
+[
+  {
+    "role": "DSP",
+    "repo": "ibm-granite/granite-4.0-h-350m-GGUF",
+    "upstream": "ibm-granite/granite-4.0-h-350m",
+    "revision": "ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+    "license": "apache-2.0",
+    "file": "granite-4.0-h-350m-Q4_K_M.gguf",
+    "bytes": 222662560,
+    "sha256": "0a8d6a7373602fadfba274a640ba784b86cc6847f1c67f1b0a90fa2ec266b7fb",
+    "question": "What exact feature shape and clock should the FARGAN boundary enforce, and what first oracle-resynthesis test could catch a scaling or alignment error?"
+  },
+  {
+    "role": "Akustik",
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "upstream": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "license": "apache-2.0",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "question": "How would you intervene on duration, F0 and voicedness independently, and what failure would invalidate the pitch control?"
+  },
+  {
+    "role": "Rust",
+    "repo": "unsloth/Qwen3-0.6B-GGUF",
+    "upstream": "Qwen/Qwen3-0.6B",
+    "revision": "50968a4468ef4233ed78cd7c3de230dd1d61a56b",
+    "license": "apache-2.0",
+    "file": "Qwen3-0.6B-Q4_K_M.gguf",
+    "bytes": 396705472,
+    "sha256": "ac2d97712095a558e31573f62f466a3f9d93990898b0ec79d7c974c1780d524a",
+    "question": "What Rust-side checks would catch shape/stride and state-buffer mistakes against the reference implementation? Give a measurable release gate."
+  },
+  {
+    "role": "Hörtest",
+    "repo": "ggml-org/gemma-3-1b-it-GGUF",
+    "upstream": "google/gemma-3-1b-it",
+    "revision": "f9c28bcd85737ffc5aef028638d3341d49869c27",
+    "license": "gemma",
+    "file": "gemma-3-1b-it-Q4_K_M.gguf",
+    "bytes": 806058240,
+    "sha256": "8ccc5cd1f1b3602548715ae25a66ed73fd5dc68a210412eea643eb20eb75a135",
+    "question": "How would you run a small blinded German listening test that can distinguish pronunciation, naturalness and speaker identity without relying on English MOS?"
+  },
+  {
+    "role": "Korpus",
+    "repo": "unsloth/gemma-3-270m-it-GGUF",
+    "upstream": "google/gemma-3-270m-it",
+    "revision": "c90975dbd40c0c7b275fefaae758c3415c906238",
+    "license": "gemma",
+    "file": "gemma-3-270m-it-Q4_K_M.gguf",
+    "bytes": 253115424,
+    "sha256": "b1baabd6b729e4041822220d3e648e00d99cac5df86b10dffb77bcccf0688e39",
+    "question": "Which split policy and provenance evidence reduce recording/session leakage and track license and speaker rights separately?"
+  },
+  {
+    "role": "Dialog",
+    "repo": "bartowski/Qwen2-0.5B-Instruct-GGUF",
+    "upstream": "Qwen/Qwen2-0.5B-Instruct",
+    "revision": "a641934b5ba7a4b798fdc6aaf1138ce156ae7da1",
+    "license": "apache-2.0",
+    "file": "Qwen2-0.5B-Instruct-Q4_K_M.gguf",
+    "bytes": 397805248,
+    "sha256": "ca7490f00135c413e0827cbc27333985f937188c19caa2321365644211a3ed4a",
+    "question": "What should be measured during sentence streaming and interruption, and how can you verify speech stops without corrupting the next turn?"
+  },
+  {
+    "role": "ClayCode",
+    "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "upstream": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+    "license": "apache-2.0",
+    "file": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+    "bytes": 1055609824,
+    "sha256": "77665ea4815999596525c636fbeb56ba8b080b46ae85efef4f0d986a139834d7",
+    "question": "Design a minimal typed synthesis request and receipt for a local client called ClayCode. How do you expose unsupported controls and tie audio to the selected model?"
+  },
+  {
+    "role": "GWT",
+    "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "upstream": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "license": "apache-2.0",
+    "file": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "bytes": 668788096,
+    "sha256": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+    "question": "GWT is a local dialogue coordinator. What timestamps and turn IDs are needed to reject stale chunks after user interruption? Give one integration test."
+  },
+  {
+    "role": "smallH",
+    "repo": "mradermacher/SmolLM2-135M-Instruct-GGUF",
+    "upstream": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "revision": "34d6b157ff9fb55285116fa8524deb0d90a4982e",
+    "license": "apache-2.0",
+    "file": "SmolLM2-135M-Instruct.Q4_K_M.gguf",
+    "bytes": 105454560,
+    "sha256": "ee1bbe2dd452b84feaf94a02150c04f10ba13f6840c389bab0f70f99c21ed02a",
+    "question": "smallH is a low-power CPU profile. Which CPU, memory and timing measurements should decide whether it uses the full voice or a simpler fallback? Give one test."
+  },
+  {
+    "role": "Replikation",
+    "repo": "mradermacher/SmolLM2-360M-Instruct-GGUF",
+    "upstream": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "revision": "f7912c3eb910fbb4ef48244e7753f4c1296c2782",
+    "license": "apache-2.0",
+    "file": "SmolLM2-360M-Instruct.Q4_K_M.gguf",
+    "bytes": 270590976,
+    "sha256": "ade7aee1e5bd7c3b8f1fedafc61a1a0be31e8afa64e006607cd202323e2ccce0",
+    "question": "What minimum public artifacts and one offline replay check would enable an independent team to reproduce an acoustic-model comparison?"
+  }
+]

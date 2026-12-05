@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="482.4pt" height="262.8pt" viewBox="0 0 482.4 262.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T23:36:31.855744</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 262.8 
+L 482.4 262.8 
+L 482.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 103.9572 87.754176 
+L 145.2024 87.754176 
+Q 150.70176 87.754176 150.70176 84.8844 
+L 150.70176 60.9696 
+Q 150.70176 58.099824 145.2024 58.099824 
+L 103.9572 58.099824 
+Q 98.45784 58.099824 98.45784 60.9696 
+L 98.45784 84.8844 
+Q 98.45784 87.754176 103.9572 87.754176 
+z
+" clip-path="url(#pda6310f13f)" style="fill: #ffffff; stroke: #087f8c; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 268.938 87.754176 
+L 369.7596 87.754176 
+Q 375.25896 87.754176 375.25896 84.8844 
+L 375.25896 60.9696 
+Q 375.25896 58.099824 369.7596 58.099824 
+L 268.938 58.099824 
+Q 263.43864 58.099824 263.43864 60.9696 
+L 263.43864 84.8844 
+Q 263.43864 87.754176 268.938 87.754176 
+z
+" clip-path="url(#pda6310f13f)" style="fill: #ffffff; stroke: #b66b08; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 195.6132 135.583776 
+L 401.8392 135.583776 
+Q 407.33856 135.583776 407.33856 132.714 
+L 407.33856 108.7992 
+Q 407.33856 105.929424 401.8392 105.929424 
+L 195.6132 105.929424 
+Q 190.11384 105.929424 190.11384 108.7992 
+L 190.11384 132.714 
+Q 190.11384 135.583776 195.6132 135.583776 
+z
+" clip-path="url(#pda6310f13f)" style="fill: #ffffff; stroke: #087f8c; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 268.938 183.413376 
+L 356.0112 183.413376 
+Q 361.51056 183.413376 361.51056 180.5436 
+L 361.51056 156.6288 
+Q 361.51056 153.759024 356.0112 153.759024 
+L 268.938 153.759024 
+Q 263.43864 153.759024 263.43864 156.6288 
+L 263.43864 180.5436 
+Q 263.43864 183.413376 268.938 183.413376 
+z
+" clip-path="url(#pda6310f13f)" style="fill: #ffffff; stroke: #b66b08; stroke-width: 1.25; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 103.9572 72.927 
+L 461.4156 72.927 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #d9e0e5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 103.9572 120.7566 
+L 461.4156 120.7566 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #d9e0e5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 103.9572 168.5862 
+L 461.4156 168.5862 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #d9e0e5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 145.2024 100.42902 
+L 145.2024 56.18664 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #17324d; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 195.6132 148.25862 
+L 195.6132 104.01624 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #17324d; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 268.938 196.08822 
+L 268.938 151.84584 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #17324d; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 401.8392 148.25862 
+L 401.8392 104.01624 
+" clip-path="url(#pda6310f13f)" style="fill: none; stroke: #17324d; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="16.884" y="20.31444" transform="rotate(-0 16.884 20.31444)">Messgrenzen bei Double-talk und Abbruch</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="19.1754" y="75.410438" transform="rotate(-0 19.1754 75.410438)">Mikrofon</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="19.1754" y="123.240037" transform="rotate(-0 19.1754 123.240037)">Ausgabe</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="19.1754" y="171.069637" transform="rotate(-0 19.1754 171.069637)">Kontrolle</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #087f8c" x="124.5798" y="75.410438" transform="rotate(-0 124.5798 75.410438)">Sprache</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b66b08" x="319.3488" y="75.410438" transform="rotate(-0 319.3488 75.410438)">Double-talk</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #087f8c" x="298.7262" y="123.240037" transform="rotate(-0 298.7262 123.240037)">PCM der Epoche e</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b66b08" x="312.4746" y="171.069637" transform="rotate(-0 312.4746 171.069637)">Cancel: e → e+1</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17324d" x="145.2024" y="51.40368" transform="rotate(-0 145.2024 51.40368)">t₀</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17324d" x="195.6132" y="99.23328" transform="rotate(-0 195.6132 99.23328)">t₁</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17324d" x="268.938" y="147.06288" transform="rotate(-0 268.938 147.06288)">t_c</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #17324d" x="401.8392" y="99.23328" transform="rotate(-0 401.8392 99.23328)">tₛ</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #667684" x="415.5876" y="147.06288" transform="rotate(-0 415.5876 147.06288)">Ruhe</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="21.4668" y="204.4584" transform="rotate(-0 21.4668 204.4584)">t₀: physisches Ende der Eingabe · t₁: erster physischer Sprachoutput</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17324d" x="21.4668" y="218.80728" transform="rotate(-0 21.4668 218.80728)">t_c: akzeptiertes Cancel · tₛ: letzter alter Output oberhalb der Ruhegrenze</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #087f8c" x="21.4668" y="233.15616" transform="rotate(-0 21.4668 233.15616)">E2E-Antwort = t₁ − t₀     Abbruchnachlauf = tₛ − t_c</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #667684" x="21.4668" y="247.50504" transform="rotate(-0 21.4668 247.50504)">Extern synchronisiert messen; alte Epochen verwerfen. Zeitachse schematisch.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pda6310f13f">
+   <rect x="16.884" y="13.14" width="458.28" height="239.148"/>
+  </clipPath>
+ </defs>
+</svg>

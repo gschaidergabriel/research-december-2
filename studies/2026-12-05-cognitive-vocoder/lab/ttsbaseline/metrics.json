@@ -1,0 +1,105 @@
+{
+  "text": "Im Arbeitsraum ist ein neuer Beitrag angekommen. Möchtest du ihn hören?",
+  "model_repo": "Thorsten-Voice/Piper-Base",
+  "model_revision": "41fb90aa991fc17c903b7db72a450c297130811d",
+  "model_file": "onnx/base_e961.onnx",
+  "model_sha256": "ea01b491b411c3a4849fc381f515644e461561c0997db03b685faf952392dd4f",
+  "code_tag": "v1.4.2",
+  "code_commit": "d6975e21a440c0d8b6e5fb7c41027409af13d44d",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "threads": {
+    "intra_op": 2,
+    "inter_op": 1
+  },
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "cpu_count": 9,
+  "packages": {
+    "piper-tts": "1.4.2",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.5.5"
+  },
+  "model_load_seconds": 0.5863113279999652,
+  "cold_from_python_script_entry_seconds": 1.0396942929999113,
+  "cold_rtf": 0.2573327402191995,
+  "warm_median_rtf": 0.05951067702359399,
+  "runs": [
+    {
+      "run": 0,
+      "state": "first_synthesis",
+      "synthesis_seconds": 0.3202614629999516,
+      "audio_seconds": 4.040272108843538,
+      "rtf": 0.07926730041250149,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.10009713620371083,
+      "sha256": "d897deec71be1fb2f66c146c0963c6f70cc9475bb27423cb36b1cfb45b2e2047"
+    },
+    {
+      "run": 1,
+      "state": "warm",
+      "synthesis_seconds": 0.24320299900000464,
+      "audio_seconds": 4.08671201814059,
+      "rtf": 0.05951067702359399,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.09602208878620697,
+      "sha256": "8c924a0cbc5c16f8ff73e07162bfaba66b056e33896211dbce18eefc88e1cf67"
+    },
+    {
+      "run": 2,
+      "state": "warm",
+      "synthesis_seconds": 0.25257962299997416,
+      "audio_seconds": 4.191201814058957,
+      "rtf": 0.06026424739384339,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.10166120308091098,
+      "sha256": "8bf8aa81b5fc21e4ed9af4a85c5ace852d3dffab58e21806df991b8f04a5ad1e"
+    },
+    {
+      "run": 3,
+      "state": "warm",
+      "synthesis_seconds": 0.2448264489999019,
+      "audio_seconds": 3.93578231292517,
+      "rtf": 0.062205282084806385,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.09223236369086897,
+      "sha256": "f9ebb6c27c7351096801d3369d3bedea31af21c652e4198b89414a9cf11400b2"
+    },
+    {
+      "run": 4,
+      "state": "warm",
+      "synthesis_seconds": 0.17581140800007233,
+      "audio_seconds": 4.051882086167801,
+      "rtf": 0.04339006028834163,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.11445395821089946,
+      "sha256": "512aec9bce195ac9722901446a2d66c28d2a27cd30aaad011e68e09536721556"
+    },
+    {
+      "run": 5,
+      "state": "warm",
+      "synthesis_seconds": 0.19448597700011305,
+      "audio_seconds": 4.307301587301588,
+      "rtf": 0.04515262585129393,
+      "sample_rate": 22050,
+      "peak": 0.799957275390625,
+      "rms": 0.10940073718117597,
+      "sha256": "a1712b64a4876879537009b98a79b97e7559129b88a65d2c49cc4c3cce00223c"
+    }
+  ],
+  "notes": [
+    "Downloads excluded; models fully local before all timing.",
+    "Cold means fresh Python process/model, OS filesystem caches not dropped; timer starts at script entry, excludes interpreter startup.",
+    "Warm means same loaded ONNX session, repeated sentence; 5 runs, no network.",
+    "RTF=wall seconds/audio seconds; lower is faster.",
+    "Only CPUExecutionProvider. External Piper/VITS/ONNX, not own vocoder; no training here.",
+    "Audio not human-listened in this execution. No MOS or intelligibility claim."
+  ]
+}
